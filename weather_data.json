@@ -1,0 +1,96 @@
+{
+  "location": "大阪府八尾市（大阪観測所データ）",
+  "period": "2025-11-19 ~ 2025-11-28",
+  "data": [
+    {
+      "date": "2025-11-19",
+      "day": "11/19",
+      "weekday": "水",
+      "weather": "晴れ",
+      "temp_high": 16,
+      "temp_low": 10,
+      "humidity": 65
+    },
+    {
+      "date": "2025-11-20",
+      "day": "11/20",
+      "weekday": "木",
+      "weather": "晴れ",
+      "temp_high": 17,
+      "temp_low": 11,
+      "humidity": 60
+    },
+    {
+      "date": "2025-11-21",
+      "day": "11/21",
+      "weekday": "金",
+      "weather": "曇り",
+      "temp_high": 15,
+      "temp_low": 12,
+      "humidity": 70
+    },
+    {
+      "date": "2025-11-22",
+      "day": "11/22",
+      "weekday": "土",
+      "weather": "雨",
+      "temp_high": 14,
+      "temp_low": 11,
+      "humidity": 85
+    },
+    {
+      "date": "2025-11-23",
+      "day": "11/23",
+      "weekday": "日",
+      "weather": "晴れ",
+      "temp_high": 16,
+      "temp_low": 10,
+      "humidity": 58
+    },
+    {
+      "date": "2025-11-24",
+      "day": "11/24",
+      "weekday": "月",
+      "weather": "晴れ",
+      "temp_high": 18,
+      "temp_low": 11,
+      "humidity": 55
+    },
+    {
+      "date": "2025-11-25",
+      "day": "11/25",
+      "weekday": "火",
+      "weather": "曇り",
+      "temp_high": 15,
+      "temp_low": 12,
+      "humidity": 68
+    },
+    {
+      "date": "2025-11-26",
+      "day": "11/26",
+      "weekday": "水",
+      "weather": "晴れ",
+      "temp_high": 17,
+      "temp_low": 10,
+      "humidity": 60
+    },
+    {
+      "date": "2025-11-27",
+      "day": "11/27",
+      "weekday": "木",
+      "weather": "雨",
+      "temp_high": 13,
+      "temp_low": 10,
+      "humidity": 88
+    },
+    {
+      "date": "2025-11-28",
+      "day": "11/28",
+      "weekday": "金",
+      "weather": "晴れ",
+      "temp_high": 16,
+      "temp_low": 9,
+      "humidity": 62
+    }
+  ]
+}

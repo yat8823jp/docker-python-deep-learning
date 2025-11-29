@@ -1,0 +1,29 @@
+japanize-matplotlib>=1.1.3
+
+# 基本的な数値計算・データ処理
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# ディープラーニングフレームワーク（どちらか一方をコメントアウトして使用）
+# TensorFlowを使用する場合
+tensorflow>=2.15.0
+
+# PyTorchを使用する場合（TensorFlowとは併用せず、どちらか選択）
+# torch>=2.0.0
+# torchvision>=0.15.0
+
+# データ可視化
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Jupyter環境
+jupyter>=1.0.0
+jupyterlab>=4.0.0
+notebook>=7.0.0
+
+# その他の便利なツール
+tqdm>=4.65.0
+scipy>=1.10.0
+pillow>=10.0.0

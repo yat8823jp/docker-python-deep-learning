@@ -1,0 +1,2310 @@
+{
+  "period": "2025-09-12 to 2025-11-29",
+  "total_races": 288,
+  "data": [
+    {
+      "date": "2025-11-29",
+      "race_number": 1,
+      "winner_number": 12,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 2,
+      "winner_number": 16,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 3,
+      "winner_number": 8,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 4,
+      "winner_number": 13,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 5,
+      "winner_number": 2,
+      "race_name": "5R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 6,
+      "winner_number": 13,
+      "race_name": "6R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 7,
+      "winner_number": 14,
+      "race_name": "7R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 8,
+      "winner_number": 4,
+      "race_name": "8R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 9,
+      "winner_number": 4,
+      "race_name": "9R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 10,
+      "winner_number": 11,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 11,
+      "winner_number": 4,
+      "race_name": "11R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-29",
+      "race_number": 12,
+      "winner_number": 9,
+      "race_name": "12R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 1,
+      "winner_number": 4,
+      "race_name": "1R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 2,
+      "winner_number": 15,
+      "race_name": "2R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 3,
+      "winner_number": 18,
+      "race_name": "3R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 4,
+      "winner_number": 1,
+      "race_name": "4R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 5,
+      "winner_number": 5,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 6,
+      "winner_number": 17,
+      "race_name": "6R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 7,
+      "winner_number": 11,
+      "race_name": "7R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 8,
+      "winner_number": 15,
+      "race_name": "8R",
+      "track": "中山",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 9,
+      "winner_number": 14,
+      "race_name": "9R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 10,
+      "winner_number": 7,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 11,
+      "winner_number": 7,
+      "race_name": "11R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-28",
+      "race_number": 12,
+      "winner_number": 8,
+      "race_name": "12R",
+      "track": "阪神",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 1,
+      "winner_number": 4,
+      "race_name": "1R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 2,
+      "winner_number": 6,
+      "race_name": "2R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 3,
+      "winner_number": 1,
+      "race_name": "3R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 4,
+      "winner_number": 9,
+      "race_name": "4R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 5,
+      "winner_number": 14,
+      "race_name": "5R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 6,
+      "winner_number": 3,
+      "race_name": "6R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 7,
+      "winner_number": 7,
+      "race_name": "7R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 8,
+      "winner_number": 2,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 9,
+      "winner_number": 2,
+      "race_name": "9R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 10,
+      "winner_number": 13,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 11,
+      "winner_number": 17,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-22",
+      "race_number": 12,
+      "winner_number": 1,
+      "race_name": "12R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 1,
+      "winner_number": 18,
+      "race_name": "1R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 2,
+      "winner_number": 18,
+      "race_name": "2R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 3,
+      "winner_number": 10,
+      "race_name": "3R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 4,
+      "winner_number": 16,
+      "race_name": "4R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 5,
+      "winner_number": 5,
+      "race_name": "5R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 6,
+      "winner_number": 3,
+      "race_name": "6R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 7,
+      "winner_number": 4,
+      "race_name": "7R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 8,
+      "winner_number": 16,
+      "race_name": "8R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 9,
+      "winner_number": 3,
+      "race_name": "9R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 10,
+      "winner_number": 10,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 11,
+      "winner_number": 8,
+      "race_name": "11R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-21",
+      "race_number": 12,
+      "winner_number": 11,
+      "race_name": "12R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 1,
+      "winner_number": 5,
+      "race_name": "1R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 2,
+      "winner_number": 12,
+      "race_name": "2R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 3,
+      "winner_number": 9,
+      "race_name": "3R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 4,
+      "winner_number": 9,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 5,
+      "winner_number": 1,
+      "race_name": "5R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 6,
+      "winner_number": 5,
+      "race_name": "6R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 7,
+      "winner_number": 4,
+      "race_name": "7R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 8,
+      "winner_number": 18,
+      "race_name": "8R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 9,
+      "winner_number": 6,
+      "race_name": "9R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 10,
+      "winner_number": 5,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 11,
+      "winner_number": 6,
+      "race_name": "11R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-15",
+      "race_number": 12,
+      "winner_number": 6,
+      "race_name": "12R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 1,
+      "winner_number": 1,
+      "race_name": "1R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 2,
+      "winner_number": 1,
+      "race_name": "2R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 3,
+      "winner_number": 18,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 4,
+      "winner_number": 13,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 5,
+      "winner_number": 12,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 6,
+      "winner_number": 18,
+      "race_name": "6R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 7,
+      "winner_number": 15,
+      "race_name": "7R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 8,
+      "winner_number": 10,
+      "race_name": "8R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 9,
+      "winner_number": 18,
+      "race_name": "9R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 10,
+      "winner_number": 3,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 11,
+      "winner_number": 4,
+      "race_name": "11R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-14",
+      "race_number": 12,
+      "winner_number": 6,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 1,
+      "winner_number": 12,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 2,
+      "winner_number": 12,
+      "race_name": "2R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 3,
+      "winner_number": 9,
+      "race_name": "3R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 4,
+      "winner_number": 4,
+      "race_name": "4R",
+      "track": "中山",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 5,
+      "winner_number": 4,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 6,
+      "winner_number": 17,
+      "race_name": "6R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 7,
+      "winner_number": 4,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 8,
+      "winner_number": 17,
+      "race_name": "8R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 9,
+      "winner_number": 16,
+      "race_name": "9R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 10,
+      "winner_number": 14,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 11,
+      "winner_number": 5,
+      "race_name": "11R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-08",
+      "race_number": 12,
+      "winner_number": 4,
+      "race_name": "12R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 1,
+      "winner_number": 15,
+      "race_name": "1R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 2,
+      "winner_number": 17,
+      "race_name": "2R",
+      "track": "阪神",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 3,
+      "winner_number": 18,
+      "race_name": "3R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 4,
+      "winner_number": 14,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 5,
+      "winner_number": 7,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 6,
+      "winner_number": 17,
+      "race_name": "6R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 7,
+      "winner_number": 7,
+      "race_name": "7R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 8,
+      "winner_number": 9,
+      "race_name": "8R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 9,
+      "winner_number": 11,
+      "race_name": "9R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 10,
+      "winner_number": 5,
+      "race_name": "10R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 11,
+      "winner_number": 1,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-07",
+      "race_number": 12,
+      "winner_number": 7,
+      "race_name": "12R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 1,
+      "winner_number": 3,
+      "race_name": "1R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 2,
+      "winner_number": 8,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 3,
+      "winner_number": 1,
+      "race_name": "3R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 4,
+      "winner_number": 16,
+      "race_name": "4R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 5,
+      "winner_number": 12,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 6,
+      "winner_number": 9,
+      "race_name": "6R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 7,
+      "winner_number": 8,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 8,
+      "winner_number": 5,
+      "race_name": "8R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 9,
+      "winner_number": 4,
+      "race_name": "9R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 10,
+      "winner_number": 2,
+      "race_name": "10R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 11,
+      "winner_number": 17,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-11-01",
+      "race_number": 12,
+      "winner_number": 15,
+      "race_name": "12R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 1,
+      "winner_number": 6,
+      "race_name": "1R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 2,
+      "winner_number": 7,
+      "race_name": "2R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 3,
+      "winner_number": 8,
+      "race_name": "3R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 4,
+      "winner_number": 10,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 5,
+      "winner_number": 2,
+      "race_name": "5R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 6,
+      "winner_number": 6,
+      "race_name": "6R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 7,
+      "winner_number": 3,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 8,
+      "winner_number": 11,
+      "race_name": "8R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 9,
+      "winner_number": 8,
+      "race_name": "9R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 10,
+      "winner_number": 8,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 11,
+      "winner_number": 17,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-31",
+      "race_number": 12,
+      "winner_number": 8,
+      "race_name": "12R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 1,
+      "winner_number": 8,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 2,
+      "winner_number": 15,
+      "race_name": "2R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 3,
+      "winner_number": 7,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 4,
+      "winner_number": 8,
+      "race_name": "4R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 5,
+      "winner_number": 1,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 6,
+      "winner_number": 13,
+      "race_name": "6R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 7,
+      "winner_number": 16,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 8,
+      "winner_number": 15,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 9,
+      "winner_number": 15,
+      "race_name": "9R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 10,
+      "winner_number": 4,
+      "race_name": "10R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 11,
+      "winner_number": 15,
+      "race_name": "11R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-25",
+      "race_number": 12,
+      "winner_number": 10,
+      "race_name": "12R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 1,
+      "winner_number": 16,
+      "race_name": "1R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 2,
+      "winner_number": 6,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 3,
+      "winner_number": 4,
+      "race_name": "3R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 4,
+      "winner_number": 10,
+      "race_name": "4R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 5,
+      "winner_number": 7,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 6,
+      "winner_number": 10,
+      "race_name": "6R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 7,
+      "winner_number": 7,
+      "race_name": "7R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 8,
+      "winner_number": 7,
+      "race_name": "8R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 9,
+      "winner_number": 6,
+      "race_name": "9R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 10,
+      "winner_number": 8,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 11,
+      "winner_number": 13,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-24",
+      "race_number": 12,
+      "winner_number": 1,
+      "race_name": "12R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 1,
+      "winner_number": 16,
+      "race_name": "1R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 2,
+      "winner_number": 6,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 3,
+      "winner_number": 4,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 4,
+      "winner_number": 6,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 5,
+      "winner_number": 16,
+      "race_name": "5R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 6,
+      "winner_number": 8,
+      "race_name": "6R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 7,
+      "winner_number": 1,
+      "race_name": "7R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 8,
+      "winner_number": 4,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 9,
+      "winner_number": 13,
+      "race_name": "9R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 10,
+      "winner_number": 12,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 11,
+      "winner_number": 15,
+      "race_name": "11R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-18",
+      "race_number": 12,
+      "winner_number": 2,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 1,
+      "winner_number": 10,
+      "race_name": "1R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 2,
+      "winner_number": 12,
+      "race_name": "2R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 3,
+      "winner_number": 6,
+      "race_name": "3R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 4,
+      "winner_number": 3,
+      "race_name": "4R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 5,
+      "winner_number": 3,
+      "race_name": "5R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 6,
+      "winner_number": 18,
+      "race_name": "6R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 7,
+      "winner_number": 11,
+      "race_name": "7R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 8,
+      "winner_number": 2,
+      "race_name": "8R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 9,
+      "winner_number": 4,
+      "race_name": "9R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 10,
+      "winner_number": 18,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 11,
+      "winner_number": 18,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-17",
+      "race_number": 12,
+      "winner_number": 9,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 1,
+      "winner_number": 13,
+      "race_name": "1R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 2,
+      "winner_number": 10,
+      "race_name": "2R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 3,
+      "winner_number": 4,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 4,
+      "winner_number": 18,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 5,
+      "winner_number": 2,
+      "race_name": "5R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 6,
+      "winner_number": 8,
+      "race_name": "6R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 7,
+      "winner_number": 18,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 8,
+      "winner_number": 12,
+      "race_name": "8R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 9,
+      "winner_number": 14,
+      "race_name": "9R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 10,
+      "winner_number": 5,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 11,
+      "winner_number": 1,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-11",
+      "race_number": 12,
+      "winner_number": 16,
+      "race_name": "12R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 1,
+      "winner_number": 8,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 2,
+      "winner_number": 12,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 3,
+      "winner_number": 3,
+      "race_name": "3R",
+      "track": "中山",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 4,
+      "winner_number": 5,
+      "race_name": "4R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 5,
+      "winner_number": 6,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 6,
+      "winner_number": 6,
+      "race_name": "6R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 7,
+      "winner_number": 10,
+      "race_name": "7R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 8,
+      "winner_number": 11,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 9,
+      "winner_number": 13,
+      "race_name": "9R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 10,
+      "winner_number": 13,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 11,
+      "winner_number": 10,
+      "race_name": "11R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-10",
+      "race_number": 12,
+      "winner_number": 3,
+      "race_name": "12R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 1,
+      "winner_number": 13,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 2,
+      "winner_number": 18,
+      "race_name": "2R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 3,
+      "winner_number": 8,
+      "race_name": "3R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 4,
+      "winner_number": 15,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 5,
+      "winner_number": 10,
+      "race_name": "5R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 6,
+      "winner_number": 7,
+      "race_name": "6R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 7,
+      "winner_number": 10,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 8,
+      "winner_number": 4,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 9,
+      "winner_number": 3,
+      "race_name": "9R",
+      "track": "阪神",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 10,
+      "winner_number": 11,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 11,
+      "winner_number": 15,
+      "race_name": "11R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-04",
+      "race_number": 12,
+      "winner_number": 15,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 1,
+      "winner_number": 9,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 2,
+      "winner_number": 3,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 3,
+      "winner_number": 12,
+      "race_name": "3R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 4,
+      "winner_number": 17,
+      "race_name": "4R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 5,
+      "winner_number": 12,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 6,
+      "winner_number": 10,
+      "race_name": "6R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 7,
+      "winner_number": 7,
+      "race_name": "7R",
+      "track": "阪神",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 8,
+      "winner_number": 17,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 2400
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 9,
+      "winner_number": 14,
+      "race_name": "9R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 10,
+      "winner_number": 15,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 11,
+      "winner_number": 4,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-10-03",
+      "race_number": 12,
+      "winner_number": 4,
+      "race_name": "12R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 1,
+      "winner_number": 8,
+      "race_name": "1R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 2,
+      "winner_number": 14,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 3,
+      "winner_number": 2,
+      "race_name": "3R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 4,
+      "winner_number": 8,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 5,
+      "winner_number": 14,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 6,
+      "winner_number": 13,
+      "race_name": "6R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 7,
+      "winner_number": 9,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 8,
+      "winner_number": 1,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 9,
+      "winner_number": 2,
+      "race_name": "9R",
+      "track": "阪神",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 10,
+      "winner_number": 11,
+      "race_name": "10R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 11,
+      "winner_number": 11,
+      "race_name": "11R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-27",
+      "race_number": 12,
+      "winner_number": 9,
+      "race_name": "12R",
+      "track": "中山",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 1,
+      "winner_number": 8,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 2,
+      "winner_number": 5,
+      "race_name": "2R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 3,
+      "winner_number": 1,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 4,
+      "winner_number": 17,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 5,
+      "winner_number": 11,
+      "race_name": "5R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 6,
+      "winner_number": 9,
+      "race_name": "6R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 7,
+      "winner_number": 12,
+      "race_name": "7R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 8,
+      "winner_number": 13,
+      "race_name": "8R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 9,
+      "winner_number": 9,
+      "race_name": "9R",
+      "track": "阪神",
+      "distance": 1200
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 10,
+      "winner_number": 15,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 11,
+      "winner_number": 2,
+      "race_name": "11R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-26",
+      "race_number": 12,
+      "winner_number": 7,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 1,
+      "winner_number": 3,
+      "race_name": "1R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 2,
+      "winner_number": 5,
+      "race_name": "2R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 3,
+      "winner_number": 3,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 4,
+      "winner_number": 10,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 5,
+      "winner_number": 10,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 6,
+      "winner_number": 9,
+      "race_name": "6R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 7,
+      "winner_number": 3,
+      "race_name": "7R",
+      "track": "東京",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 8,
+      "winner_number": 14,
+      "race_name": "8R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 9,
+      "winner_number": 1,
+      "race_name": "9R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 10,
+      "winner_number": 1,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 11,
+      "winner_number": 14,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-20",
+      "race_number": 12,
+      "winner_number": 3,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 1,
+      "winner_number": 3,
+      "race_name": "1R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 2,
+      "winner_number": 4,
+      "race_name": "2R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 3,
+      "winner_number": 11,
+      "race_name": "3R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 4,
+      "winner_number": 12,
+      "race_name": "4R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 5,
+      "winner_number": 5,
+      "race_name": "5R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 6,
+      "winner_number": 11,
+      "race_name": "6R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 7,
+      "winner_number": 11,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 8,
+      "winner_number": 2,
+      "race_name": "8R",
+      "track": "中山",
+      "distance": 2000
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 9,
+      "winner_number": 1,
+      "race_name": "9R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 10,
+      "winner_number": 12,
+      "race_name": "10R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 11,
+      "winner_number": 3,
+      "race_name": "11R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-19",
+      "race_number": 12,
+      "winner_number": 6,
+      "race_name": "12R",
+      "track": "中山",
+      "distance": 2000
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 1,
+      "winner_number": 16,
+      "race_name": "1R",
+      "track": "東京",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 2,
+      "winner_number": 8,
+      "race_name": "2R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 3,
+      "winner_number": 7,
+      "race_name": "3R",
+      "track": "阪神",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 4,
+      "winner_number": 5,
+      "race_name": "4R",
+      "track": "東京",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 5,
+      "winner_number": 6,
+      "race_name": "5R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 6,
+      "winner_number": 13,
+      "race_name": "6R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 7,
+      "winner_number": 10,
+      "race_name": "7R",
+      "track": "京都",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 8,
+      "winner_number": 4,
+      "race_name": "8R",
+      "track": "東京",
+      "distance": 1200
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 9,
+      "winner_number": 6,
+      "race_name": "9R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 10,
+      "winner_number": 1,
+      "race_name": "10R",
+      "track": "東京",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 11,
+      "winner_number": 13,
+      "race_name": "11R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-09-13",
+      "race_number": 12,
+      "winner_number": 10,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 1,
+      "winner_number": 9,
+      "race_name": "1R",
+      "track": "中山",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 2,
+      "winner_number": 4,
+      "race_name": "2R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 3,
+      "winner_number": 5,
+      "race_name": "3R",
+      "track": "京都",
+      "distance": 1600
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 4,
+      "winner_number": 14,
+      "race_name": "4R",
+      "track": "京都",
+      "distance": 2000
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 5,
+      "winner_number": 10,
+      "race_name": "5R",
+      "track": "京都",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 6,
+      "winner_number": 6,
+      "race_name": "6R",
+      "track": "東京",
+      "distance": 2000
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 7,
+      "winner_number": 4,
+      "race_name": "7R",
+      "track": "阪神",
+      "distance": 2400
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 8,
+      "winner_number": 11,
+      "race_name": "8R",
+      "track": "京都",
+      "distance": 1200
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 9,
+      "winner_number": 11,
+      "race_name": "9R",
+      "track": "中山",
+      "distance": 1800
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 10,
+      "winner_number": 4,
+      "race_name": "10R",
+      "track": "京都",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 11,
+      "winner_number": 6,
+      "race_name": "11R",
+      "track": "中山",
+      "distance": 1400
+    },
+    {
+      "date": "2025-09-12",
+      "race_number": 12,
+      "winner_number": 15,
+      "race_name": "12R",
+      "track": "京都",
+      "distance": 2400
+    }
+  ]
+}

@@ -1,0 +1,1142 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 754B done
+#1 DONE 0.0s
+
+#2 [auth] library/python:pull token for registry-1.docker.io
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.13-slim
+#3 DONE 1.5s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 2B done
+#4 DONE 0.0s
+
+#5 [1/6] FROM docker.io/library/python:3.13-slim@sha256:326df678c20c78d465db501563f3492d17c42a4afe33a1f2bf5406a1d56b0e86
+#5 DONE 0.0s
+
+#6 [2/6] WORKDIR /app
+#6 CACHED
+
+#7 [internal] load build context
+#7 transferring context: 1.42kB done
+#7 DONE 0.0s
+
+#8 [3/6] RUN apt-get update && apt-get install -y     build-essential     curl     git     && rm -rf /var/lib/apt/lists/*
+#8 0.357 Hit:1 http://deb.debian.org/debian trixie InRelease
+#8 0.357 Get:2 http://deb.debian.org/debian trixie-updates InRelease [47.3 kB]
+#8 0.372 Get:3 http://deb.debian.org/debian-security trixie-security InRelease [43.4 kB]
+#8 0.379 Get:4 http://deb.debian.org/debian trixie/main arm64 Packages [9607 kB]
+#8 0.514 Get:5 http://deb.debian.org/debian trixie-updates/main arm64 Packages [5404 B]
+#8 0.514 Get:6 http://deb.debian.org/debian-security trixie-security/main arm64 Packages [76.3 kB]
+#8 1.019 Fetched 9779 kB in 1s (10.7 MB/s)
+#8 1.019 Reading package lists...
+#8 1.264 Reading package lists...
+#8 1.492 Building dependency tree...
+#8 1.549 Reading state information...
+#8 1.637 The following additional packages will be installed:
+#8 1.637   bash-completion binutils binutils-aarch64-linux-gnu binutils-common bzip2
+#8 1.637   cpp cpp-14 cpp-14-aarch64-linux-gnu cpp-aarch64-linux-gnu dpkg-dev fakeroot
+#8 1.637   g++ g++-14 g++-14-aarch64-linux-gnu g++-aarch64-linux-gnu gcc gcc-14
+#8 1.637   gcc-14-aarch64-linux-gnu gcc-aarch64-linux-gnu git-man krb5-locales less
+#8 1.637   libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl
+#8 1.637   libasan8 libatomic1 libbinutils libbrotli1 libc-dev-bin libc6-dev
+#8 1.637   libcbor0.10 libcc1-0 libcom-err2 libcrypt-dev libctf-nobfd0 libctf0
+#8 1.637   libcurl3t64-gnutls libcurl4t64 libdpkg-perl libedit2 liberror-perl libexpat1
+#8 1.637   libfakeroot libfido2-1 libfile-fcntllock-perl libgcc-14-dev
+#8 1.637   libgdbm-compat4t64 libgnutls30t64 libgomp1 libgprofng0 libgssapi-krb5-2
+#8 1.637   libhwasan0 libidn2-0 libisl23 libitm1 libjansson4 libk5crypto3 libkeyutils1
+#8 1.637   libkrb5-3 libkrb5support0 libldap-common libldap2 liblocale-gettext-perl
+#8 1.637   liblsan0 libmpc3 libmpfr6 libnghttp2-14 libnghttp3-9 libngtcp2-16
+#8 1.637   libngtcp2-crypto-gnutls8 libp11-kit0 libperl5.40 libpsl5t64 librtmp1
+#8 1.637   libsasl2-2 libsasl2-modules libsasl2-modules-db libsframe1 libssh2-1t64
+#8 1.637   libstdc++-14-dev libtasn1-6 libtsan2 libubsan1 libunistring5 libx11-6
+#8 1.637   libx11-data libxau6 libxcb1 libxdmcp6 libxext6 libxmuu1 linux-libc-dev make
+#8 1.637   manpages manpages-dev openssh-client patch perl perl-modules-5.40
+#8 1.637   publicsuffix rpcsvc-proto sq xauth xz-utils
+#8 1.638 Suggested packages:
+#8 1.638   binutils-doc gprofng-gui binutils-gold bzip2-doc cpp-doc gcc-14-locales
+#8 1.638   cpp-14-doc debian-keyring debian-tag2upload-keyring gcc-14-doc gcc-multilib
+#8 1.638   autoconf automake libtool flex bison gdb gcc-doc gdb-aarch64-linux-gnu
+#8 1.638   gettext-base git-doc git-email git-gui gitk gitweb git-cvs git-mediawiki
+#8 1.638   git-svn libc-devtools glibc-doc sensible-utils bzr gnutls-bin krb5-doc
+#8 1.638   krb5-user libsasl2-modules-gssapi-mit | libsasl2-modules-gssapi-heimdal
+#8 1.638   libsasl2-modules-ldap libsasl2-modules-otp libsasl2-modules-sql
+#8 1.638   libstdc++-14-doc make-doc man-browser keychain libpam-ssh monkeysphere
+#8 1.638   ssh-askpass ed diffutils-doc perl-doc libterm-readline-gnu-perl
+#8 1.638   | libterm-readline-perl-perl libtap-harness-archive-perl
+#8 1.900 The following NEW packages will be installed:
+#8 1.900   bash-completion binutils binutils-aarch64-linux-gnu binutils-common
+#8 1.900   build-essential bzip2 cpp cpp-14 cpp-14-aarch64-linux-gnu
+#8 1.900   cpp-aarch64-linux-gnu curl dpkg-dev fakeroot g++ g++-14
+#8 1.900   g++-14-aarch64-linux-gnu g++-aarch64-linux-gnu gcc gcc-14
+#8 1.900   gcc-14-aarch64-linux-gnu gcc-aarch64-linux-gnu git git-man krb5-locales less
+#8 1.900   libalgorithm-diff-perl libalgorithm-diff-xs-perl libalgorithm-merge-perl
+#8 1.900   libasan8 libatomic1 libbinutils libbrotli1 libc-dev-bin libc6-dev
+#8 1.900   libcbor0.10 libcc1-0 libcom-err2 libcrypt-dev libctf-nobfd0 libctf0
+#8 1.900   libcurl3t64-gnutls libcurl4t64 libdpkg-perl libedit2 liberror-perl libexpat1
+#8 1.900   libfakeroot libfido2-1 libfile-fcntllock-perl libgcc-14-dev
+#8 1.900   libgdbm-compat4t64 libgnutls30t64 libgomp1 libgprofng0 libgssapi-krb5-2
+#8 1.900   libhwasan0 libidn2-0 libisl23 libitm1 libjansson4 libk5crypto3 libkeyutils1
+#8 1.900   libkrb5-3 libkrb5support0 libldap-common libldap2 liblocale-gettext-perl
+#8 1.900   liblsan0 libmpc3 libmpfr6 libnghttp2-14 libnghttp3-9 libngtcp2-16
+#8 1.900   libngtcp2-crypto-gnutls8 libp11-kit0 libperl5.40 libpsl5t64 librtmp1
+#8 1.900   libsasl2-2 libsasl2-modules libsasl2-modules-db libsframe1 libssh2-1t64
+#8 1.900   libstdc++-14-dev libtasn1-6 libtsan2 libubsan1 libunistring5 libx11-6
+#8 1.900   libx11-data libxau6 libxcb1 libxdmcp6 libxext6 libxmuu1 linux-libc-dev make
+#8 1.900   manpages manpages-dev openssh-client patch perl perl-modules-5.40
+#8 1.900   publicsuffix rpcsvc-proto sq xauth xz-utils
+#8 1.928 0 upgraded, 108 newly installed, 0 to remove and 0 not upgraded.
+#8 1.928 Need to get 101 MB of archives.
+#8 1.928 After this operation, 435 MB of additional disk space will be used.
+#8 1.928 Get:1 http://deb.debian.org/debian trixie/main arm64 libexpat1 arm64 2.7.1-2 [93.3 kB]
+#8 1.944 Get:2 http://deb.debian.org/debian trixie/main arm64 liblocale-gettext-perl arm64 1.07-7+b1 [15.2 kB]
+#8 1.954 Get:3 http://deb.debian.org/debian trixie/main arm64 less arm64 668-1 [156 kB]
+#8 1.969 Get:4 http://deb.debian.org/debian trixie/main arm64 bash-completion all 1:2.16.0-7 [319 kB]
+#8 2.011 Get:5 http://deb.debian.org/debian trixie/main arm64 bzip2 arm64 1.0.8-6 [39.5 kB]
+#8 2.019 Get:6 http://deb.debian.org/debian trixie/main arm64 krb5-locales all 1.21.3-5 [101 kB]
+#8 2.028 Get:7 http://deb.debian.org/debian trixie/main arm64 manpages all 6.9.1-1 [1393 kB]
+#8 2.054 Get:8 http://deb.debian.org/debian trixie/main arm64 libedit2 arm64 3.1-20250104-1 [89.3 kB]
+#8 2.069 Get:9 http://deb.debian.org/debian trixie/main arm64 libcbor0.10 arm64 0.10.2-2 [27.4 kB]
+#8 2.078 Get:10 http://deb.debian.org/debian trixie/main arm64 libfido2-1 arm64 1.15.0-1+b1 [74.3 kB]
+#8 2.092 Get:11 http://deb.debian.org/debian trixie/main arm64 libkrb5support0 arm64 1.21.3-5 [32.4 kB]
+#8 2.107 Get:12 http://deb.debian.org/debian trixie/main arm64 libcom-err2 arm64 1.47.2-3+b3 [24.9 kB]
+#8 2.107 Get:13 http://deb.debian.org/debian trixie/main arm64 libk5crypto3 arm64 1.21.3-5 [81.2 kB]
+#8 2.108 Get:14 http://deb.debian.org/debian trixie/main arm64 libkeyutils1 arm64 1.6.3-6 [9716 B]
+#8 2.118 Get:15 http://deb.debian.org/debian trixie/main arm64 libkrb5-3 arm64 1.21.3-5 [308 kB]
+#8 2.119 Get:16 http://deb.debian.org/debian trixie/main arm64 libgssapi-krb5-2 arm64 1.21.3-5 [127 kB]
+#8 2.126 Get:17 http://deb.debian.org/debian trixie/main arm64 openssh-client arm64 1:10.0p1-7 [925 kB]
+#8 2.144 Get:18 http://deb.debian.org/debian trixie/main arm64 perl-modules-5.40 all 5.40.1-6 [3019 kB]
+#8 2.187 Get:19 http://deb.debian.org/debian trixie/main arm64 libgdbm-compat4t64 arm64 1.24-2 [50.3 kB]
+#8 2.198 Get:20 http://deb.debian.org/debian trixie/main arm64 libperl5.40 arm64 5.40.1-6 [4142 kB]
+#8 2.248 Get:21 http://deb.debian.org/debian trixie/main arm64 perl arm64 5.40.1-6 [267 kB]
+#8 2.256 Get:22 http://deb.debian.org/debian trixie/main arm64 xz-utils arm64 5.8.1-1 [657 kB]
+#8 2.269 Get:23 http://deb.debian.org/debian trixie/main arm64 libsframe1 arm64 2.44-3 [77.8 kB]
+#8 2.279 Get:24 http://deb.debian.org/debian trixie/main arm64 binutils-common arm64 2.44-3 [2509 kB]
+#8 2.315 Get:25 http://deb.debian.org/debian trixie/main arm64 libbinutils arm64 2.44-3 [660 kB]
+#8 2.328 Get:26 http://deb.debian.org/debian trixie/main arm64 libgprofng0 arm64 2.44-3 [668 kB]
+#8 2.341 Get:27 http://deb.debian.org/debian trixie/main arm64 libctf-nobfd0 arm64 2.44-3 [152 kB]
+#8 2.376 Get:28 http://deb.debian.org/debian trixie/main arm64 libctf0 arm64 2.44-3 [84.2 kB]
+#8 2.390 Get:29 http://deb.debian.org/debian trixie/main arm64 libjansson4 arm64 2.14-2+b3 [39.2 kB]
+#8 2.402 Get:30 http://deb.debian.org/debian trixie/main arm64 binutils-aarch64-linux-gnu arm64 2.44-3 [820 kB]
+#8 2.419 Get:31 http://deb.debian.org/debian trixie/main arm64 binutils arm64 2.44-3 [262 kB]
+#8 2.440 Get:32 http://deb.debian.org/debian trixie/main arm64 libc-dev-bin arm64 2.41-12 [57.4 kB]
+#8 2.450 Get:33 http://deb.debian.org/debian trixie/main arm64 linux-libc-dev all 6.12.57-1 [2692 kB]
+#8 2.483 Get:34 http://deb.debian.org/debian trixie/main arm64 libcrypt-dev arm64 1:4.4.38-1 [123 kB]
+#8 2.500 Get:35 http://deb.debian.org/debian trixie/main arm64 rpcsvc-proto arm64 1.4.3-1+b1 [60.5 kB]
+#8 2.511 Get:36 http://deb.debian.org/debian trixie/main arm64 libc6-dev arm64 2.41-12 [1621 kB]
+#8 2.536 Get:37 http://deb.debian.org/debian trixie/main arm64 libisl23 arm64 0.27-1 [601 kB]
+#8 2.554 Get:38 http://deb.debian.org/debian trixie/main arm64 libmpfr6 arm64 4.2.2-1 [685 kB]
+#8 2.598 Get:39 http://deb.debian.org/debian trixie/main arm64 libmpc3 arm64 1.3.1-1+b3 [50.5 kB]
+#8 2.631 Get:40 http://deb.debian.org/debian trixie/main arm64 cpp-14-aarch64-linux-gnu arm64 14.2.0-19 [9169 kB]
+#8 2.725 Get:41 http://deb.debian.org/debian trixie/main arm64 cpp-14 arm64 14.2.0-19 [1276 B]
+#8 2.725 Get:42 http://deb.debian.org/debian trixie/main arm64 cpp-aarch64-linux-gnu arm64 4:14.2.0-1 [4832 B]
+#8 2.725 Get:43 http://deb.debian.org/debian trixie/main arm64 cpp arm64 4:14.2.0-1 [1568 B]
+#8 2.725 Get:44 http://deb.debian.org/debian trixie/main arm64 libcc1-0 arm64 14.2.0-19 [42.2 kB]
+#8 2.726 Get:45 http://deb.debian.org/debian trixie/main arm64 libgomp1 arm64 14.2.0-19 [124 kB]
+#8 2.726 Get:46 http://deb.debian.org/debian trixie/main arm64 libitm1 arm64 14.2.0-19 [24.2 kB]
+#8 2.726 Get:47 http://deb.debian.org/debian trixie/main arm64 libatomic1 arm64 14.2.0-19 [10.1 kB]
+#8 2.742 Get:48 http://deb.debian.org/debian trixie/main arm64 libasan8 arm64 14.2.0-19 [2578 kB]
+#8 2.797 Get:49 http://deb.debian.org/debian trixie/main arm64 liblsan0 arm64 14.2.0-19 [1161 kB]
+#8 2.823 Get:50 http://deb.debian.org/debian trixie/main arm64 libtsan2 arm64 14.2.0-19 [2383 kB]
+#8 2.869 Get:51 http://deb.debian.org/debian trixie/main arm64 libubsan1 arm64 14.2.0-19 [1039 kB]
+#8 2.887 Get:52 http://deb.debian.org/debian trixie/main arm64 libhwasan0 arm64 14.2.0-19 [1442 kB]
+#8 2.905 Get:53 http://deb.debian.org/debian trixie/main arm64 libgcc-14-dev arm64 14.2.0-19 [2359 kB]
+#8 2.951 Get:54 http://deb.debian.org/debian trixie/main arm64 gcc-14-aarch64-linux-gnu arm64 14.2.0-19 [17.7 MB]
+#8 3.171 Get:55 http://deb.debian.org/debian trixie/main arm64 gcc-14 arm64 14.2.0-19 [529 kB]
+#8 3.174 Get:56 http://deb.debian.org/debian trixie/main arm64 gcc-aarch64-linux-gnu arm64 4:14.2.0-1 [1440 B]
+#8 3.174 Get:57 http://deb.debian.org/debian trixie/main arm64 gcc arm64 4:14.2.0-1 [5136 B]
+#8 3.174 Get:58 http://deb.debian.org/debian trixie/main arm64 libstdc++-14-dev arm64 14.2.0-19 [2295 kB]
+#8 3.203 Get:59 http://deb.debian.org/debian trixie/main arm64 g++-14-aarch64-linux-gnu arm64 14.2.0-19 [10.1 MB]
+#8 3.316 Get:60 http://deb.debian.org/debian trixie/main arm64 g++-14 arm64 14.2.0-19 [22.5 kB]
+#8 3.316 Get:61 http://deb.debian.org/debian trixie/main arm64 g++-aarch64-linux-gnu arm64 4:14.2.0-1 [1200 B]
+#8 3.316 Get:62 http://deb.debian.org/debian trixie/main arm64 g++ arm64 4:14.2.0-1 [1332 B]
+#8 3.328 Get:63 http://deb.debian.org/debian trixie/main arm64 make arm64 4.4.1-2 [452 kB]
+#8 3.344 Get:64 http://deb.debian.org/debian trixie/main arm64 libdpkg-perl all 1.22.21 [650 kB]
+#8 3.361 Get:65 http://deb.debian.org/debian trixie/main arm64 patch arm64 2.8-2 [128 kB]
+#8 3.373 Get:66 http://deb.debian.org/debian trixie/main arm64 dpkg-dev all 1.22.21 [1338 kB]
+#8 3.382 Get:67 http://deb.debian.org/debian trixie/main arm64 build-essential arm64 12.12 [4624 B]
+#8 3.382 Get:68 http://deb.debian.org/debian trixie/main arm64 libbrotli1 arm64 1.1.0-2+b7 [308 kB]
+#8 3.403 Get:69 http://deb.debian.org/debian trixie/main arm64 libunistring5 arm64 1.3-2 [453 kB]
+#8 3.407 Get:70 http://deb.debian.org/debian trixie/main arm64 libidn2-0 arm64 2.3.8-2 [107 kB]
+#8 3.408 Get:71 http://deb.debian.org/debian trixie/main arm64 libsasl2-modules-db arm64 2.1.28+dfsg1-9 [20.1 kB]
+#8 3.417 Get:72 http://deb.debian.org/debian trixie/main arm64 libsasl2-2 arm64 2.1.28+dfsg1-9 [55.6 kB]
+#8 3.458 Get:73 http://deb.debian.org/debian trixie/main arm64 libldap2 arm64 2.6.10+dfsg-1 [179 kB]
+#8 3.469 Get:74 http://deb.debian.org/debian trixie/main arm64 libnghttp2-14 arm64 1.64.0-1.1 [71.4 kB]
+#8 3.484 Get:75 http://deb.debian.org/debian trixie/main arm64 libnghttp3-9 arm64 1.8.0-1 [63.2 kB]
+#8 3.494 Get:76 http://deb.debian.org/debian trixie/main arm64 libpsl5t64 arm64 0.21.2-1.1+b1 [57.1 kB]
+#8 3.507 Get:77 http://deb.debian.org/debian trixie/main arm64 libp11-kit0 arm64 0.25.5-3 [409 kB]
+#8 3.522 Get:78 http://deb.debian.org/debian trixie/main arm64 libtasn1-6 arm64 4.20.0-2 [47.3 kB]
+#8 3.523 Get:79 http://deb.debian.org/debian trixie/main arm64 libgnutls30t64 arm64 3.8.9-3 [1375 kB]
+#8 3.544 Get:80 http://deb.debian.org/debian trixie/main arm64 librtmp1 arm64 2.4+20151223.gitfa8646d.1-2+b5 [56.8 kB]
+#8 3.558 Get:81 http://deb.debian.org/debian trixie/main arm64 libssh2-1t64 arm64 1.11.1-1 [235 kB]
+#8 3.572 Get:82 http://deb.debian.org/debian trixie/main arm64 libcurl4t64 arm64 8.14.1-2+deb13u2 [359 kB]
+#8 3.581 Get:83 http://deb.debian.org/debian trixie/main arm64 curl arm64 8.14.1-2+deb13u2 [262 kB]
+#8 3.603 Get:84 http://deb.debian.org/debian trixie/main arm64 libfakeroot arm64 1.37.1.1-1 [29.6 kB]
+#8 3.611 Get:85 http://deb.debian.org/debian trixie/main arm64 fakeroot arm64 1.37.1.1-1 [75.4 kB]
+#8 3.620 Get:86 http://deb.debian.org/debian trixie/main arm64 libngtcp2-16 arm64 1.11.0-1 [121 kB]
+#8 3.623 Get:87 http://deb.debian.org/debian trixie/main arm64 libngtcp2-crypto-gnutls8 arm64 1.11.0-1 [28.2 kB]
+#8 3.623 Get:88 http://deb.debian.org/debian trixie/main arm64 libcurl3t64-gnutls arm64 8.14.1-2+deb13u2 [354 kB]
+#8 3.629 Get:89 http://deb.debian.org/debian trixie/main arm64 liberror-perl all 0.17030-1 [26.9 kB]
+#8 3.635 Get:90 http://deb.debian.org/debian trixie/main arm64 git-man all 1:2.47.3-0+deb13u1 [2205 kB]
+#8 3.664 Get:91 http://deb.debian.org/debian trixie/main arm64 git arm64 1:2.47.3-0+deb13u1 [8666 kB]
+#8 3.761 Get:92 http://deb.debian.org/debian trixie/main arm64 libalgorithm-diff-perl all 1.201-1 [43.3 kB]
+#8 3.762 Get:93 http://deb.debian.org/debian trixie/main arm64 libalgorithm-diff-xs-perl arm64 0.04-9 [10.9 kB]
+#8 3.762 Get:94 http://deb.debian.org/debian trixie/main arm64 libalgorithm-merge-perl all 0.08-5 [11.8 kB]
+#8 3.776 Get:95 http://deb.debian.org/debian trixie/main arm64 libfile-fcntllock-perl arm64 0.22-4+b4 [34.6 kB]
+#8 3.787 Get:96 http://deb.debian.org/debian trixie/main arm64 libldap-common all 2.6.10+dfsg-1 [35.1 kB]
+#8 3.800 Get:97 http://deb.debian.org/debian trixie/main arm64 libsasl2-modules arm64 2.1.28+dfsg1-9 [62.9 kB]
+#8 3.808 Get:98 http://deb.debian.org/debian trixie/main arm64 libxau6 arm64 1:1.0.11-1 [20.6 kB]
+#8 3.810 Get:99 http://deb.debian.org/debian trixie/main arm64 libxdmcp6 arm64 1:1.1.5-1 [27.8 kB]
+#8 3.823 Get:100 http://deb.debian.org/debian trixie/main arm64 libxcb1 arm64 1.17.0-2+b1 [143 kB]
+#8 3.833 Get:101 http://deb.debian.org/debian trixie/main arm64 libx11-data all 2:1.8.12-1 [343 kB]
+#8 3.842 Get:102 http://deb.debian.org/debian trixie/main arm64 libx11-6 arm64 2:1.8.12-1 [795 kB]
+#8 3.857 Get:103 http://deb.debian.org/debian trixie/main arm64 libxext6 arm64 2:1.3.4-1+b3 [49.2 kB]
+#8 3.867 Get:104 http://deb.debian.org/debian trixie/main arm64 libxmuu1 arm64 2:1.1.3-3+b4 [22.0 kB]
+#8 3.875 Get:105 http://deb.debian.org/debian trixie/main arm64 manpages-dev all 6.9.1-1 [2122 kB]
+#8 3.921 Get:106 http://deb.debian.org/debian trixie/main arm64 publicsuffix all 20250328.1952-0.1 [296 kB]
+#8 3.931 Get:107 http://deb.debian.org/debian trixie/main arm64 sq arm64 1.3.1-2+b1 [4981 kB]
+#8 3.995 Get:108 http://deb.debian.org/debian trixie/main arm64 xauth arm64 1:1.1.2-1.1 [35.4 kB]
+#8 4.095 debconf: unable to initialize frontend: Dialog
+#8 4.095 debconf: (TERM is not set, so the dialog frontend is not usable.)
+#8 4.095 debconf: falling back to frontend: Readline
+#8 4.095 debconf: unable to initialize frontend: Readline
+#8 4.095 debconf: (Can't locate Term/ReadLine.pm in @INC (you may need to install the Term::ReadLine module) (@INC entries checked: /etc/perl /usr/local/lib/aarch64-linux-gnu/perl/5.40.1 /usr/local/share/perl/5.40.1 /usr/lib/aarch64-linux-gnu/perl5/5.40 /usr/share/perl5 /usr/lib/aarch64-linux-gnu/perl-base /usr/lib/aarch64-linux-gnu/perl/5.40 /usr/share/perl/5.40 /usr/local/lib/site_perl) at /usr/share/perl5/Debconf/FrontEnd/Readline.pm line 8, <STDIN> line 108.)
+#8 4.095 debconf: falling back to frontend: Teletype
+#8 4.097 debconf: unable to initialize frontend: Teletype
+#8 4.097 debconf: (This frontend requires a controlling tty.)
+#8 4.097 debconf: falling back to frontend: Noninteractive
+#8 5.009 Fetched 101 MB in 2s (48.4 MB/s)
+#8 5.021 Selecting previously unselected package libexpat1:arm64.
+#8 5.021 (Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 5642 files and directories currently installed.)
+#8 5.024 Preparing to unpack .../000-libexpat1_2.7.1-2_arm64.deb ...
+#8 5.025 Unpacking libexpat1:arm64 (2.7.1-2) ...
+#8 5.040 Selecting previously unselected package liblocale-gettext-perl.
+#8 5.040 Preparing to unpack .../001-liblocale-gettext-perl_1.07-7+b1_arm64.deb ...
+#8 5.041 Unpacking liblocale-gettext-perl (1.07-7+b1) ...
+#8 5.051 Selecting previously unselected package less.
+#8 5.051 Preparing to unpack .../002-less_668-1_arm64.deb ...
+#8 5.052 Unpacking less (668-1) ...
+#8 5.067 Selecting previously unselected package bash-completion.
+#8 5.068 Preparing to unpack .../003-bash-completion_1%3a2.16.0-7_all.deb ...
+#8 5.070 Unpacking bash-completion (1:2.16.0-7) ...
+#8 5.107 Selecting previously unselected package bzip2.
+#8 5.107 Preparing to unpack .../004-bzip2_1.0.8-6_arm64.deb ...
+#8 5.108 Unpacking bzip2 (1.0.8-6) ...
+#8 5.119 Selecting previously unselected package krb5-locales.
+#8 5.120 Preparing to unpack .../005-krb5-locales_1.21.3-5_all.deb ...
+#8 5.120 Unpacking krb5-locales (1.21.3-5) ...
+#8 5.133 Selecting previously unselected package manpages.
+#8 5.133 Preparing to unpack .../006-manpages_6.9.1-1_all.deb ...
+#8 5.135 Unpacking manpages (6.9.1-1) ...
+#8 5.182 Selecting previously unselected package libedit2:arm64.
+#8 5.182 Preparing to unpack .../007-libedit2_3.1-20250104-1_arm64.deb ...
+#8 5.183 Unpacking libedit2:arm64 (3.1-20250104-1) ...
+#8 5.195 Selecting previously unselected package libcbor0.10:arm64.
+#8 5.196 Preparing to unpack .../008-libcbor0.10_0.10.2-2_arm64.deb ...
+#8 5.196 Unpacking libcbor0.10:arm64 (0.10.2-2) ...
+#8 5.206 Selecting previously unselected package libfido2-1:arm64.
+#8 5.207 Preparing to unpack .../009-libfido2-1_1.15.0-1+b1_arm64.deb ...
+#8 5.208 Unpacking libfido2-1:arm64 (1.15.0-1+b1) ...
+#8 5.219 Selecting previously unselected package libkrb5support0:arm64.
+#8 5.219 Preparing to unpack .../010-libkrb5support0_1.21.3-5_arm64.deb ...
+#8 5.220 Unpacking libkrb5support0:arm64 (1.21.3-5) ...
+#8 5.230 Selecting previously unselected package libcom-err2:arm64.
+#8 5.231 Preparing to unpack .../011-libcom-err2_1.47.2-3+b3_arm64.deb ...
+#8 5.232 Unpacking libcom-err2:arm64 (1.47.2-3+b3) ...
+#8 5.243 Selecting previously unselected package libk5crypto3:arm64.
+#8 5.243 Preparing to unpack .../012-libk5crypto3_1.21.3-5_arm64.deb ...
+#8 5.244 Unpacking libk5crypto3:arm64 (1.21.3-5) ...
+#8 5.258 Selecting previously unselected package libkeyutils1:arm64.
+#8 5.258 Preparing to unpack .../013-libkeyutils1_1.6.3-6_arm64.deb ...
+#8 5.259 Unpacking libkeyutils1:arm64 (1.6.3-6) ...
+#8 5.270 Selecting previously unselected package libkrb5-3:arm64.
+#8 5.271 Preparing to unpack .../014-libkrb5-3_1.21.3-5_arm64.deb ...
+#8 5.272 Unpacking libkrb5-3:arm64 (1.21.3-5) ...
+#8 5.298 Selecting previously unselected package libgssapi-krb5-2:arm64.
+#8 5.299 Preparing to unpack .../015-libgssapi-krb5-2_1.21.3-5_arm64.deb ...
+#8 5.300 Unpacking libgssapi-krb5-2:arm64 (1.21.3-5) ...
+#8 5.315 Selecting previously unselected package openssh-client.
+#8 5.315 Preparing to unpack .../016-openssh-client_1%3a10.0p1-7_arm64.deb ...
+#8 5.318 Unpacking openssh-client (1:10.0p1-7) ...
+#8 5.363 Selecting previously unselected package perl-modules-5.40.
+#8 5.363 Preparing to unpack .../017-perl-modules-5.40_5.40.1-6_all.deb ...
+#8 5.364 Unpacking perl-modules-5.40 (5.40.1-6) ...
+#8 5.508 Selecting previously unselected package libgdbm-compat4t64:arm64.
+#8 5.509 Preparing to unpack .../018-libgdbm-compat4t64_1.24-2_arm64.deb ...
+#8 5.510 Unpacking libgdbm-compat4t64:arm64 (1.24-2) ...
+#8 5.522 Selecting previously unselected package libperl5.40:arm64.
+#8 5.523 Preparing to unpack .../019-libperl5.40_5.40.1-6_arm64.deb ...
+#8 5.523 Unpacking libperl5.40:arm64 (5.40.1-6) ...
+#8 5.690 Selecting previously unselected package perl.
+#8 5.691 Preparing to unpack .../020-perl_5.40.1-6_arm64.deb ...
+#8 5.692 Unpacking perl (5.40.1-6) ...
+#8 5.711 Selecting previously unselected package xz-utils.
+#8 5.711 Preparing to unpack .../021-xz-utils_5.8.1-1_arm64.deb ...
+#8 5.712 Unpacking xz-utils (5.8.1-1) ...
+#8 5.743 Selecting previously unselected package libsframe1:arm64.
+#8 5.744 Preparing to unpack .../022-libsframe1_2.44-3_arm64.deb ...
+#8 5.744 Unpacking libsframe1:arm64 (2.44-3) ...
+#8 5.757 Selecting previously unselected package binutils-common:arm64.
+#8 5.758 Preparing to unpack .../023-binutils-common_2.44-3_arm64.deb ...
+#8 5.758 Unpacking binutils-common:arm64 (2.44-3) ...
+#8 5.866 Selecting previously unselected package libbinutils:arm64.
+#8 5.866 Preparing to unpack .../024-libbinutils_2.44-3_arm64.deb ...
+#8 5.867 Unpacking libbinutils:arm64 (2.44-3) ...
+#8 5.904 Selecting previously unselected package libgprofng0:arm64.
+#8 5.905 Preparing to unpack .../025-libgprofng0_2.44-3_arm64.deb ...
+#8 5.906 Unpacking libgprofng0:arm64 (2.44-3) ...
+#8 5.940 Selecting previously unselected package libctf-nobfd0:arm64.
+#8 5.940 Preparing to unpack .../026-libctf-nobfd0_2.44-3_arm64.deb ...
+#8 5.941 Unpacking libctf-nobfd0:arm64 (2.44-3) ...
+#8 5.958 Selecting previously unselected package libctf0:arm64.
+#8 5.958 Preparing to unpack .../027-libctf0_2.44-3_arm64.deb ...
+#8 5.959 Unpacking libctf0:arm64 (2.44-3) ...
+#8 5.972 Selecting previously unselected package libjansson4:arm64.
+#8 5.973 Preparing to unpack .../028-libjansson4_2.14-2+b3_arm64.deb ...
+#8 5.974 Unpacking libjansson4:arm64 (2.14-2+b3) ...
+#8 5.983 Selecting previously unselected package binutils-aarch64-linux-gnu.
+#8 5.983 Preparing to unpack .../029-binutils-aarch64-linux-gnu_2.44-3_arm64.deb ...
+#8 5.984 Unpacking binutils-aarch64-linux-gnu (2.44-3) ...
+#8 6.051 Selecting previously unselected package binutils.
+#8 6.052 Preparing to unpack .../030-binutils_2.44-3_arm64.deb ...
+#8 6.053 Unpacking binutils (2.44-3) ...
+#8 6.073 Selecting previously unselected package libc-dev-bin.
+#8 6.073 Preparing to unpack .../031-libc-dev-bin_2.41-12_arm64.deb ...
+#8 6.074 Unpacking libc-dev-bin (2.41-12) ...
+#8 6.086 Selecting previously unselected package linux-libc-dev.
+#8 6.086 Preparing to unpack .../032-linux-libc-dev_6.12.57-1_all.deb ...
+#8 6.087 Unpacking linux-libc-dev (6.12.57-1) ...
+#8 6.187 Selecting previously unselected package libcrypt-dev:arm64.
+#8 6.188 Preparing to unpack .../033-libcrypt-dev_1%3a4.4.38-1_arm64.deb ...
+#8 6.191 Unpacking libcrypt-dev:arm64 (1:4.4.38-1) ...
+#8 6.202 Selecting previously unselected package rpcsvc-proto.
+#8 6.202 Preparing to unpack .../034-rpcsvc-proto_1.4.3-1+b1_arm64.deb ...
+#8 6.203 Unpacking rpcsvc-proto (1.4.3-1+b1) ...
+#8 6.215 Selecting previously unselected package libc6-dev:arm64.
+#8 6.216 Preparing to unpack .../035-libc6-dev_2.41-12_arm64.deb ...
+#8 6.216 Unpacking libc6-dev:arm64 (2.41-12) ...
+#8 6.292 Selecting previously unselected package libisl23:arm64.
+#8 6.293 Preparing to unpack .../036-libisl23_0.27-1_arm64.deb ...
+#8 6.294 Unpacking libisl23:arm64 (0.27-1) ...
+#8 6.328 Selecting previously unselected package libmpfr6:arm64.
+#8 6.328 Preparing to unpack .../037-libmpfr6_4.2.2-1_arm64.deb ...
+#8 6.329 Unpacking libmpfr6:arm64 (4.2.2-1) ...
+#8 6.351 Selecting previously unselected package libmpc3:arm64.
+#8 6.352 Preparing to unpack .../038-libmpc3_1.3.1-1+b3_arm64.deb ...
+#8 6.353 Unpacking libmpc3:arm64 (1.3.1-1+b3) ...
+#8 6.363 Selecting previously unselected package cpp-14-aarch64-linux-gnu.
+#8 6.364 Preparing to unpack .../039-cpp-14-aarch64-linux-gnu_14.2.0-19_arm64.deb ...
+#8 6.365 Unpacking cpp-14-aarch64-linux-gnu (14.2.0-19) ...
+#8 6.643 Selecting previously unselected package cpp-14.
+#8 6.643 Preparing to unpack .../040-cpp-14_14.2.0-19_arm64.deb ...
+#8 6.646 Unpacking cpp-14 (14.2.0-19) ...
+#8 6.652 Selecting previously unselected package cpp-aarch64-linux-gnu.
+#8 6.652 Preparing to unpack .../041-cpp-aarch64-linux-gnu_4%3a14.2.0-1_arm64.deb ...
+#8 6.653 Unpacking cpp-aarch64-linux-gnu (4:14.2.0-1) ...
+#8 6.663 Selecting previously unselected package cpp.
+#8 6.663 Preparing to unpack .../042-cpp_4%3a14.2.0-1_arm64.deb ...
+#8 6.666 Unpacking cpp (4:14.2.0-1) ...
+#8 6.675 Selecting previously unselected package libcc1-0:arm64.
+#8 6.676 Preparing to unpack .../043-libcc1-0_14.2.0-19_arm64.deb ...
+#8 6.677 Unpacking libcc1-0:arm64 (14.2.0-19) ...
+#8 6.688 Selecting previously unselected package libgomp1:arm64.
+#8 6.689 Preparing to unpack .../044-libgomp1_14.2.0-19_arm64.deb ...
+#8 6.690 Unpacking libgomp1:arm64 (14.2.0-19) ...
+#8 6.706 Selecting previously unselected package libitm1:arm64.
+#8 6.707 Preparing to unpack .../045-libitm1_14.2.0-19_arm64.deb ...
+#8 6.707 Unpacking libitm1:arm64 (14.2.0-19) ...
+#8 6.720 Selecting previously unselected package libatomic1:arm64.
+#8 6.721 Preparing to unpack .../046-libatomic1_14.2.0-19_arm64.deb ...
+#8 6.722 Unpacking libatomic1:arm64 (14.2.0-19) ...
+#8 6.733 Selecting previously unselected package libasan8:arm64.
+#8 6.733 Preparing to unpack .../047-libasan8_14.2.0-19_arm64.deb ...
+#8 6.735 Unpacking libasan8:arm64 (14.2.0-19) ...
+#8 6.844 Selecting previously unselected package liblsan0:arm64.
+#8 6.844 Preparing to unpack .../048-liblsan0_14.2.0-19_arm64.deb ...
+#8 6.847 Unpacking liblsan0:arm64 (14.2.0-19) ...
+#8 6.899 Selecting previously unselected package libtsan2:arm64.
+#8 6.900 Preparing to unpack .../049-libtsan2_14.2.0-19_arm64.deb ...
+#8 6.901 Unpacking libtsan2:arm64 (14.2.0-19) ...
+#8 6.999 Selecting previously unselected package libubsan1:arm64.
+#8 7.000 Preparing to unpack .../050-libubsan1_14.2.0-19_arm64.deb ...
+#8 7.001 Unpacking libubsan1:arm64 (14.2.0-19) ...
+#8 7.049 Selecting previously unselected package libhwasan0:arm64.
+#8 7.050 Preparing to unpack .../051-libhwasan0_14.2.0-19_arm64.deb ...
+#8 7.051 Unpacking libhwasan0:arm64 (14.2.0-19) ...
+#8 7.113 Selecting previously unselected package libgcc-14-dev:arm64.
+#8 7.114 Preparing to unpack .../052-libgcc-14-dev_14.2.0-19_arm64.deb ...
+#8 7.115 Unpacking libgcc-14-dev:arm64 (14.2.0-19) ...
+#8 7.211 Selecting previously unselected package gcc-14-aarch64-linux-gnu.
+#8 7.213 Preparing to unpack .../053-gcc-14-aarch64-linux-gnu_14.2.0-19_arm64.deb ...
+#8 7.215 Unpacking gcc-14-aarch64-linux-gnu (14.2.0-19) ...
+#8 7.565 Selecting previously unselected package gcc-14.
+#8 7.566 Preparing to unpack .../054-gcc-14_14.2.0-19_arm64.deb ...
+#8 7.567 Unpacking gcc-14 (14.2.0-19) ...
+#8 7.584 Selecting previously unselected package gcc-aarch64-linux-gnu.
+#8 7.585 Preparing to unpack .../055-gcc-aarch64-linux-gnu_4%3a14.2.0-1_arm64.deb ...
+#8 7.586 Unpacking gcc-aarch64-linux-gnu (4:14.2.0-1) ...
+#8 7.596 Selecting previously unselected package gcc.
+#8 7.597 Preparing to unpack .../056-gcc_4%3a14.2.0-1_arm64.deb ...
+#8 7.600 Unpacking gcc (4:14.2.0-1) ...
+#8 7.608 Selecting previously unselected package libstdc++-14-dev:arm64.
+#8 7.608 Preparing to unpack .../057-libstdc++-14-dev_14.2.0-19_arm64.deb ...
+#8 7.609 Unpacking libstdc++-14-dev:arm64 (14.2.0-19) ...
+#8 7.720 Selecting previously unselected package g++-14-aarch64-linux-gnu.
+#8 7.721 Preparing to unpack .../058-g++-14-aarch64-linux-gnu_14.2.0-19_arm64.deb ...
+#8 7.722 Unpacking g++-14-aarch64-linux-gnu (14.2.0-19) ...
+#8 8.035 Selecting previously unselected package g++-14.
+#8 8.036 Preparing to unpack .../059-g++-14_14.2.0-19_arm64.deb ...
+#8 8.037 Unpacking g++-14 (14.2.0-19) ...
+#8 8.059 Selecting previously unselected package g++-aarch64-linux-gnu.
+#8 8.061 Preparing to unpack .../060-g++-aarch64-linux-gnu_4%3a14.2.0-1_arm64.deb ...
+#8 8.063 Unpacking g++-aarch64-linux-gnu (4:14.2.0-1) ...
+#8 8.078 Selecting previously unselected package g++.
+#8 8.079 Preparing to unpack .../061-g++_4%3a14.2.0-1_arm64.deb ...
+#8 8.080 Unpacking g++ (4:14.2.0-1) ...
+#8 8.089 Selecting previously unselected package make.
+#8 8.090 Preparing to unpack .../062-make_4.4.1-2_arm64.deb ...
+#8 8.093 Unpacking make (4.4.1-2) ...
+#8 8.119 Selecting previously unselected package libdpkg-perl.
+#8 8.120 Preparing to unpack .../063-libdpkg-perl_1.22.21_all.deb ...
+#8 8.121 Unpacking libdpkg-perl (1.22.21) ...
+#8 8.148 Selecting previously unselected package patch.
+#8 8.149 Preparing to unpack .../064-patch_2.8-2_arm64.deb ...
+#8 8.150 Unpacking patch (2.8-2) ...
+#8 8.164 Selecting previously unselected package dpkg-dev.
+#8 8.165 Preparing to unpack .../065-dpkg-dev_1.22.21_all.deb ...
+#8 8.168 Unpacking dpkg-dev (1.22.21) ...
+#8 8.219 Selecting previously unselected package build-essential.
+#8 8.220 Preparing to unpack .../066-build-essential_12.12_arm64.deb ...
+#8 8.221 Unpacking build-essential (12.12) ...
+#8 8.232 Selecting previously unselected package libbrotli1:arm64.
+#8 8.232 Preparing to unpack .../067-libbrotli1_1.1.0-2+b7_arm64.deb ...
+#8 8.233 Unpacking libbrotli1:arm64 (1.1.0-2+b7) ...
+#8 8.258 Selecting previously unselected package libunistring5:arm64.
+#8 8.258 Preparing to unpack .../068-libunistring5_1.3-2_arm64.deb ...
+#8 8.259 Unpacking libunistring5:arm64 (1.3-2) ...
+#8 8.289 Selecting previously unselected package libidn2-0:arm64.
+#8 8.290 Preparing to unpack .../069-libidn2-0_2.3.8-2_arm64.deb ...
+#8 8.291 Unpacking libidn2-0:arm64 (2.3.8-2) ...
+#8 8.304 Selecting previously unselected package libsasl2-modules-db:arm64.
+#8 8.305 Preparing to unpack .../070-libsasl2-modules-db_2.1.28+dfsg1-9_arm64.deb ...
+#8 8.308 Unpacking libsasl2-modules-db:arm64 (2.1.28+dfsg1-9) ...
+#8 8.318 Selecting previously unselected package libsasl2-2:arm64.
+#8 8.319 Preparing to unpack .../071-libsasl2-2_2.1.28+dfsg1-9_arm64.deb ...
+#8 8.320 Unpacking libsasl2-2:arm64 (2.1.28+dfsg1-9) ...
+#8 8.334 Selecting previously unselected package libldap2:arm64.
+#8 8.335 Preparing to unpack .../072-libldap2_2.6.10+dfsg-1_arm64.deb ...
+#8 8.337 Unpacking libldap2:arm64 (2.6.10+dfsg-1) ...
+#8 8.353 Selecting previously unselected package libnghttp2-14:arm64.
+#8 8.354 Preparing to unpack .../073-libnghttp2-14_1.64.0-1.1_arm64.deb ...
+#8 8.355 Unpacking libnghttp2-14:arm64 (1.64.0-1.1) ...
+#8 8.367 Selecting previously unselected package libnghttp3-9:arm64.
+#8 8.368 Preparing to unpack .../074-libnghttp3-9_1.8.0-1_arm64.deb ...
+#8 8.369 Unpacking libnghttp3-9:arm64 (1.8.0-1) ...
+#8 8.382 Selecting previously unselected package libpsl5t64:arm64.
+#8 8.383 Preparing to unpack .../075-libpsl5t64_0.21.2-1.1+b1_arm64.deb ...
+#8 8.384 Unpacking libpsl5t64:arm64 (0.21.2-1.1+b1) ...
+#8 8.400 Selecting previously unselected package libp11-kit0:arm64.
+#8 8.401 Preparing to unpack .../076-libp11-kit0_0.25.5-3_arm64.deb ...
+#8 8.402 Unpacking libp11-kit0:arm64 (0.25.5-3) ...
+#8 8.456 Selecting previously unselected package libtasn1-6:arm64.
+#8 8.456 Preparing to unpack .../077-libtasn1-6_4.20.0-2_arm64.deb ...
+#8 8.457 Unpacking libtasn1-6:arm64 (4.20.0-2) ...
+#8 8.472 Selecting previously unselected package libgnutls30t64:arm64.
+#8 8.473 Preparing to unpack .../078-libgnutls30t64_3.8.9-3_arm64.deb ...
+#8 8.474 Unpacking libgnutls30t64:arm64 (3.8.9-3) ...
+#8 8.521 Selecting previously unselected package librtmp1:arm64.
+#8 8.521 Preparing to unpack .../079-librtmp1_2.4+20151223.gitfa8646d.1-2+b5_arm64.deb ...
+#8 8.522 Unpacking librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#8 8.534 Selecting previously unselected package libssh2-1t64:arm64.
+#8 8.535 Preparing to unpack .../080-libssh2-1t64_1.11.1-1_arm64.deb ...
+#8 8.537 Unpacking libssh2-1t64:arm64 (1.11.1-1) ...
+#8 8.554 Selecting previously unselected package libcurl4t64:arm64.
+#8 8.554 Preparing to unpack .../081-libcurl4t64_8.14.1-2+deb13u2_arm64.deb ...
+#8 8.555 Unpacking libcurl4t64:arm64 (8.14.1-2+deb13u2) ...
+#8 8.578 Selecting previously unselected package curl.
+#8 8.579 Preparing to unpack .../082-curl_8.14.1-2+deb13u2_arm64.deb ...
+#8 8.580 Unpacking curl (8.14.1-2+deb13u2) ...
+#8 8.601 Selecting previously unselected package libfakeroot:arm64.
+#8 8.602 Preparing to unpack .../083-libfakeroot_1.37.1.1-1_arm64.deb ...
+#8 8.607 Unpacking libfakeroot:arm64 (1.37.1.1-1) ...
+#8 8.620 Selecting previously unselected package fakeroot.
+#8 8.621 Preparing to unpack .../084-fakeroot_1.37.1.1-1_arm64.deb ...
+#8 8.624 Unpacking fakeroot (1.37.1.1-1) ...
+#8 8.638 Selecting previously unselected package libngtcp2-16:arm64.
+#8 8.638 Preparing to unpack .../085-libngtcp2-16_1.11.0-1_arm64.deb ...
+#8 8.639 Unpacking libngtcp2-16:arm64 (1.11.0-1) ...
+#8 8.653 Selecting previously unselected package libngtcp2-crypto-gnutls8:arm64.
+#8 8.654 Preparing to unpack .../086-libngtcp2-crypto-gnutls8_1.11.0-1_arm64.deb ...
+#8 8.654 Unpacking libngtcp2-crypto-gnutls8:arm64 (1.11.0-1) ...
+#8 8.667 Selecting previously unselected package libcurl3t64-gnutls:arm64.
+#8 8.668 Preparing to unpack .../087-libcurl3t64-gnutls_8.14.1-2+deb13u2_arm64.deb ...
+#8 8.669 Unpacking libcurl3t64-gnutls:arm64 (8.14.1-2+deb13u2) ...
+#8 8.691 Selecting previously unselected package liberror-perl.
+#8 8.692 Preparing to unpack .../088-liberror-perl_0.17030-1_all.deb ...
+#8 8.693 Unpacking liberror-perl (0.17030-1) ...
+#8 8.705 Selecting previously unselected package git-man.
+#8 8.705 Preparing to unpack .../089-git-man_1%3a2.47.3-0+deb13u1_all.deb ...
+#8 8.706 Unpacking git-man (1:2.47.3-0+deb13u1) ...
+#8 8.770 Selecting previously unselected package git.
+#8 8.771 Preparing to unpack .../090-git_1%3a2.47.3-0+deb13u1_arm64.deb ...
+#8 8.775 Unpacking git (1:2.47.3-0+deb13u1) ...
+#8 8.987 Selecting previously unselected package libalgorithm-diff-perl.
+#8 8.988 Preparing to unpack .../091-libalgorithm-diff-perl_1.201-1_all.deb ...
+#8 8.990 Unpacking libalgorithm-diff-perl (1.201-1) ...
+#8 9.000 Selecting previously unselected package libalgorithm-diff-xs-perl.
+#8 9.001 Preparing to unpack .../092-libalgorithm-diff-xs-perl_0.04-9_arm64.deb ...
+#8 9.002 Unpacking libalgorithm-diff-xs-perl (0.04-9) ...
+#8 9.011 Selecting previously unselected package libalgorithm-merge-perl.
+#8 9.012 Preparing to unpack .../093-libalgorithm-merge-perl_0.08-5_all.deb ...
+#8 9.017 Unpacking libalgorithm-merge-perl (0.08-5) ...
+#8 9.029 Selecting previously unselected package libfile-fcntllock-perl.
+#8 9.030 Preparing to unpack .../094-libfile-fcntllock-perl_0.22-4+b4_arm64.deb ...
+#8 9.032 Unpacking libfile-fcntllock-perl (0.22-4+b4) ...
+#8 9.045 Selecting previously unselected package libldap-common.
+#8 9.046 Preparing to unpack .../095-libldap-common_2.6.10+dfsg-1_all.deb ...
+#8 9.047 Unpacking libldap-common (2.6.10+dfsg-1) ...
+#8 9.061 Selecting previously unselected package libsasl2-modules:arm64.
+#8 9.062 Preparing to unpack .../096-libsasl2-modules_2.1.28+dfsg1-9_arm64.deb ...
+#8 9.065 Unpacking libsasl2-modules:arm64 (2.1.28+dfsg1-9) ...
+#8 9.077 Selecting previously unselected package libxau6:arm64.
+#8 9.078 Preparing to unpack .../097-libxau6_1%3a1.0.11-1_arm64.deb ...
+#8 9.079 Unpacking libxau6:arm64 (1:1.0.11-1) ...
+#8 9.090 Selecting previously unselected package libxdmcp6:arm64.
+#8 9.091 Preparing to unpack .../098-libxdmcp6_1%3a1.1.5-1_arm64.deb ...
+#8 9.093 Unpacking libxdmcp6:arm64 (1:1.1.5-1) ...
+#8 9.103 Selecting previously unselected package libxcb1:arm64.
+#8 9.104 Preparing to unpack .../099-libxcb1_1.17.0-2+b1_arm64.deb ...
+#8 9.105 Unpacking libxcb1:arm64 (1.17.0-2+b1) ...
+#8 9.117 Selecting previously unselected package libx11-data.
+#8 9.118 Preparing to unpack .../100-libx11-data_2%3a1.8.12-1_all.deb ...
+#8 9.119 Unpacking libx11-data (2:1.8.12-1) ...
+#8 9.141 Selecting previously unselected package libx11-6:arm64.
+#8 9.142 Preparing to unpack .../101-libx11-6_2%3a1.8.12-1_arm64.deb ...
+#8 9.143 Unpacking libx11-6:arm64 (2:1.8.12-1) ...
+#8 9.178 Selecting previously unselected package libxext6:arm64.
+#8 9.179 Preparing to unpack .../102-libxext6_2%3a1.3.4-1+b3_arm64.deb ...
+#8 9.179 Unpacking libxext6:arm64 (2:1.3.4-1+b3) ...
+#8 9.193 Selecting previously unselected package libxmuu1:arm64.
+#8 9.194 Preparing to unpack .../103-libxmuu1_2%3a1.1.3-3+b4_arm64.deb ...
+#8 9.195 Unpacking libxmuu1:arm64 (2:1.1.3-3+b4) ...
+#8 9.204 Selecting previously unselected package manpages-dev.
+#8 9.205 Preparing to unpack .../104-manpages-dev_6.9.1-1_all.deb ...
+#8 9.206 Unpacking manpages-dev (6.9.1-1) ...
+#8 9.297 Selecting previously unselected package publicsuffix.
+#8 9.298 Preparing to unpack .../105-publicsuffix_20250328.1952-0.1_all.deb ...
+#8 9.299 Unpacking publicsuffix (20250328.1952-0.1) ...
+#8 9.318 Selecting previously unselected package sq.
+#8 9.319 Preparing to unpack .../106-sq_1.3.1-2+b1_arm64.deb ...
+#8 9.319 Unpacking sq (1.3.1-2+b1) ...
+#8 9.515 Selecting previously unselected package xauth.
+#8 9.516 Preparing to unpack .../107-xauth_1%3a1.1.2-1.1_arm64.deb ...
+#8 9.517 Unpacking xauth (1:1.1.2-1.1) ...
+#8 9.529 Setting up libexpat1:arm64 (2.7.1-2) ...
+#8 9.533 Setting up libxau6:arm64 (1:1.0.11-1) ...
+#8 9.537 Setting up libxdmcp6:arm64 (1:1.1.5-1) ...
+#8 9.545 Setting up libkeyutils1:arm64 (1.6.3-6) ...
+#8 9.547 Setting up libxcb1:arm64 (1.17.0-2+b1) ...
+#8 9.550 Setting up libgdbm-compat4t64:arm64 (1.24-2) ...
+#8 9.553 Setting up libcbor0.10:arm64 (0.10.2-2) ...
+#8 9.555 Setting up manpages (6.9.1-1) ...
+#8 9.559 Setting up libbrotli1:arm64 (1.1.0-2+b7) ...
+#8 9.561 Setting up libedit2:arm64 (3.1-20250104-1) ...
+#8 9.565 Setting up libsasl2-modules:arm64 (2.1.28+dfsg1-9) ...
+#8 9.569 Setting up binutils-common:arm64 (2.44-3) ...
+#8 9.571 Setting up libnghttp2-14:arm64 (1.64.0-1.1) ...
+#8 9.575 Setting up less (668-1) ...
+#8 9.581 Setting up linux-libc-dev (6.12.57-1) ...
+#8 9.583 Setting up libctf-nobfd0:arm64 (2.44-3) ...
+#8 9.587 Setting up krb5-locales (1.21.3-5) ...
+#8 9.589 Setting up libcom-err2:arm64 (1.47.2-3+b3) ...
+#8 9.591 Setting up sq (1.3.1-2+b1) ...
+#8 9.595 Setting up libgomp1:arm64 (14.2.0-19) ...
+#8 9.597 Setting up bzip2 (1.0.8-6) ...
+#8 9.601 Setting up libldap-common (2.6.10+dfsg-1) ...
+#8 9.604 Setting up libsframe1:arm64 (2.44-3) ...
+#8 9.609 Setting up libfakeroot:arm64 (1.37.1.1-1) ...
+#8 9.613 Setting up libjansson4:arm64 (2.14-2+b3) ...
+#8 9.617 Setting up libkrb5support0:arm64 (1.21.3-5) ...
+#8 9.620 Setting up libsasl2-modules-db:arm64 (2.1.28+dfsg1-9) ...
+#8 9.623 Setting up fakeroot (1.37.1.1-1) ...
+#8 9.626 update-alternatives: using /usr/bin/fakeroot-sysv to provide /usr/bin/fakeroot (fakeroot) in auto mode
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/man1/fakeroot.1.gz because associated file /usr/share/man/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/man1/faked.1.gz because associated file /usr/share/man/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/es/man1/fakeroot.1.gz because associated file /usr/share/man/es/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/es/man1/faked.1.gz because associated file /usr/share/man/es/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/fr/man1/fakeroot.1.gz because associated file /usr/share/man/fr/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/fr/man1/faked.1.gz because associated file /usr/share/man/fr/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/sv/man1/fakeroot.1.gz because associated file /usr/share/man/sv/man1/fakeroot-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.626 update-alternatives: warning: skip creation of /usr/share/man/sv/man1/faked.1.gz because associated file /usr/share/man/sv/man1/faked-sysv.1.gz (of link group fakeroot) doesn't exist
+#8 9.628 Setting up rpcsvc-proto (1.4.3-1+b1) ...
+#8 9.632 Setting up libx11-data (2:1.8.12-1) ...
+#8 9.634 Setting up make (4.4.1-2) ...
+#8 9.637 Setting up libmpfr6:arm64 (4.2.2-1) ...
+#8 9.641 Setting up bash-completion (1:2.16.0-7) ...
+#8 9.648 Setting up xz-utils (5.8.1-1) ...
+#8 9.650 update-alternatives: using /usr/bin/xz to provide /usr/bin/lzma (lzma) in auto mode
+#8 9.650 update-alternatives: warning: skip creation of /usr/share/man/man1/lzma.1.gz because associated file /usr/share/man/man1/xz.1.gz (of link group lzma) doesn't exist
+#8 9.650 update-alternatives: warning: skip creation of /usr/share/man/man1/unlzma.1.gz because associated file /usr/share/man/man1/unxz.1.gz (of link group lzma) doesn't exist
+#8 9.650 update-alternatives: warning: skip creation of /usr/share/man/man1/lzcat.1.gz because associated file /usr/share/man/man1/xzcat.1.gz (of link group lzma) doesn't exist
+#8 9.651 update-alternatives: warning: skip creation of /usr/share/man/man1/lzmore.1.gz because associated file /usr/share/man/man1/xzmore.1.gz (of link group lzma) doesn't exist
+#8 9.651 update-alternatives: warning: skip creation of /usr/share/man/man1/lzless.1.gz because associated file /usr/share/man/man1/xzless.1.gz (of link group lzma) doesn't exist
+#8 9.651 update-alternatives: warning: skip creation of /usr/share/man/man1/lzdiff.1.gz because associated file /usr/share/man/man1/xzdiff.1.gz (of link group lzma) doesn't exist
+#8 9.651 update-alternatives: warning: skip creation of /usr/share/man/man1/lzcmp.1.gz because associated file /usr/share/man/man1/xzcmp.1.gz (of link group lzma) doesn't exist
+#8 9.651 update-alternatives: warning: skip creation of /usr/share/man/man1/lzgrep.1.gz because associated file /usr/share/man/man1/xzgrep.1.gz (of link group lzma) doesn't exist
+#8 9.651 update-alternatives: warning: skip creation of /usr/share/man/man1/lzegrep.1.gz because associated file /usr/share/man/man1/xzegrep.1.gz (of link group lzma) doesn't exist
+#8 9.651 update-alternatives: warning: skip creation of /usr/share/man/man1/lzfgrep.1.gz because associated file /usr/share/man/man1/xzfgrep.1.gz (of link group lzma) doesn't exist
+#8 9.653 Setting up libp11-kit0:arm64 (0.25.5-3) ...
+#8 9.656 Setting up libunistring5:arm64 (1.3-2) ...
+#8 9.660 Setting up libmpc3:arm64 (1.3.1-1+b3) ...
+#8 9.663 Setting up libatomic1:arm64 (14.2.0-19) ...
+#8 9.667 Setting up patch (2.8-2) ...
+#8 9.669 Setting up libk5crypto3:arm64 (1.21.3-5) ...
+#8 9.673 Setting up libsasl2-2:arm64 (2.1.28+dfsg1-9) ...
+#8 9.676 Setting up libnghttp3-9:arm64 (1.8.0-1) ...
+#8 9.678 Setting up libubsan1:arm64 (14.2.0-19) ...
+#8 9.682 Setting up perl-modules-5.40 (5.40.1-6) ...
+#8 9.686 Setting up libhwasan0:arm64 (14.2.0-19) ...
+#8 9.689 Setting up libcrypt-dev:arm64 (1:4.4.38-1) ...
+#8 9.695 Setting up libasan8:arm64 (14.2.0-19) ...
+#8 9.697 Setting up libtasn1-6:arm64 (4.20.0-2) ...
+#8 9.700 Setting up git-man (1:2.47.3-0+deb13u1) ...
+#8 9.703 Setting up libx11-6:arm64 (2:1.8.12-1) ...
+#8 9.707 Setting up libngtcp2-16:arm64 (1.11.0-1) ...
+#8 9.709 Setting up libkrb5-3:arm64 (1.21.3-5) ...
+#8 9.713 Setting up libssh2-1t64:arm64 (1.11.1-1) ...
+#8 9.718 Setting up libtsan2:arm64 (14.2.0-19) ...
+#8 9.722 Setting up libbinutils:arm64 (2.44-3) ...
+#8 9.725 Setting up libfido2-1:arm64 (1.15.0-1+b1) ...
+#8 9.728 Setting up libisl23:arm64 (0.27-1) ...
+#8 9.732 Setting up libc-dev-bin (2.41-12) ...
+#8 9.734 Setting up publicsuffix (20250328.1952-0.1) ...
+#8 9.736 Setting up libcc1-0:arm64 (14.2.0-19) ...
+#8 9.741 Setting up libldap2:arm64 (2.6.10+dfsg-1) ...
+#8 9.743 Setting up libxmuu1:arm64 (2:1.1.3-3+b4) ...
+#8 9.749 Setting up liblocale-gettext-perl (1.07-7+b1) ...
+#8 9.751 Setting up liblsan0:arm64 (14.2.0-19) ...
+#8 9.755 Setting up libitm1:arm64 (14.2.0-19) ...
+#8 9.759 Setting up libctf0:arm64 (2.44-3) ...
+#8 9.761 Setting up manpages-dev (6.9.1-1) ...
+#8 9.765 Setting up libxext6:arm64 (2:1.3.4-1+b3) ...
+#8 9.768 Setting up binutils-aarch64-linux-gnu (2.44-3) ...
+#8 9.772 Setting up libidn2-0:arm64 (2.3.8-2) ...
+#8 9.774 Setting up libperl5.40:arm64 (5.40.1-6) ...
+#8 9.779 Setting up perl (5.40.1-6) ...
+#8 9.787 Setting up libgprofng0:arm64 (2.44-3) ...
+#8 9.790 Setting up libgssapi-krb5-2:arm64 (1.21.3-5) ...
+#8 9.794 Setting up libdpkg-perl (1.22.21) ...
+#8 9.799 Setting up cpp-14-aarch64-linux-gnu (14.2.0-19) ...
+#8 9.801 Setting up xauth (1:1.1.2-1.1) ...
+#8 9.805 Setting up libc6-dev:arm64 (2.41-12) ...
+#8 9.808 Setting up libgcc-14-dev:arm64 (14.2.0-19) ...
+#8 9.811 Setting up libstdc++-14-dev:arm64 (14.2.0-19) ...
+#8 9.815 Setting up libgnutls30t64:arm64 (3.8.9-3) ...
+#8 9.819 Setting up libfile-fcntllock-perl (0.22-4+b4) ...
+#8 9.827 Setting up libalgorithm-diff-perl (1.201-1) ...
+#8 9.829 Setting up openssh-client (1:10.0p1-7) ...
+#8 9.904 Setting up libpsl5t64:arm64 (0.21.2-1.1+b1) ...
+#8 9.908 Setting up binutils (2.44-3) ...
+#8 9.912 Setting up dpkg-dev (1.22.21) ...
+#8 9.918 Setting up liberror-perl (0.17030-1) ...
+#8 9.921 Setting up cpp-aarch64-linux-gnu (4:14.2.0-1) ...
+#8 9.923 Setting up librtmp1:arm64 (2.4+20151223.gitfa8646d.1-2+b5) ...
+#8 9.928 Setting up cpp-14 (14.2.0-19) ...
+#8 9.933 Setting up cpp (4:14.2.0-1) ...
+#8 9.938 Setting up gcc-14-aarch64-linux-gnu (14.2.0-19) ...
+#8 9.941 Setting up libalgorithm-diff-xs-perl (0.04-9) ...
+#8 9.945 Setting up libngtcp2-crypto-gnutls8:arm64 (1.11.0-1) ...
+#8 9.948 Setting up libalgorithm-merge-perl (0.08-5) ...
+#8 9.952 Setting up gcc-aarch64-linux-gnu (4:14.2.0-1) ...
+#8 9.955 Setting up g++-14-aarch64-linux-gnu (14.2.0-19) ...
+#8 9.958 Setting up libcurl4t64:arm64 (8.14.1-2+deb13u2) ...
+#8 9.963 Setting up libcurl3t64-gnutls:arm64 (8.14.1-2+deb13u2) ...
+#8 9.966 Setting up gcc-14 (14.2.0-19) ...
+#8 9.971 Setting up git (1:2.47.3-0+deb13u1) ...
+#8 9.977 Setting up g++-aarch64-linux-gnu (4:14.2.0-1) ...
+#8 9.982 Setting up curl (8.14.1-2+deb13u2) ...
+#8 9.991 Setting up g++-14 (14.2.0-19) ...
+#8 9.994 Setting up gcc (4:14.2.0-1) ...
+#8 10.00 Setting up g++ (4:14.2.0-1) ...
+#8 10.00 update-alternatives: using /usr/bin/g++ to provide /usr/bin/c++ (c++) in auto mode
+#8 10.00 Setting up build-essential (12.12) ...
+#8 10.01 Processing triggers for libc-bin (2.41-12) ...
+#8 DONE 10.4s
+
+#9 [4/6] COPY requirements.txt .
+#9 DONE 0.1s
+
+#10 [5/6] RUN pip install --no-cache-dir -r requirements.txt
+#10 0.852 Collecting numpy>=1.24.0 (from -r requirements.txt (line 2))
+#10 0.895   Downloading numpy-2.3.5-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (62 kB)
+#10 0.961 Collecting pandas>=2.0.0 (from -r requirements.txt (line 3))
+#10 0.971   Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata (91 kB)
+#10 1.021 Collecting scikit-learn>=1.3.0 (from -r requirements.txt (line 4))
+#10 1.031   Downloading scikit_learn-1.7.2-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (11 kB)
+#10 1.071 Collecting tensorflow>=2.15.0 (from -r requirements.txt (line 8))
+#10 1.081   Downloading tensorflow-2.20.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (4.5 kB)
+#10 1.132 Collecting matplotlib>=3.7.0 (from -r requirements.txt (line 15))
+#10 1.140   Downloading matplotlib-3.10.7-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (11 kB)
+#10 1.152 Collecting seaborn>=0.12.0 (from -r requirements.txt (line 16))
+#10 1.161   Downloading seaborn-0.13.2-py3-none-any.whl.metadata (5.4 kB)
+#10 1.185 Collecting plotly>=5.14.0 (from -r requirements.txt (line 17))
+#10 1.195   Downloading plotly-6.5.0-py3-none-any.whl.metadata (8.5 kB)
+#10 1.205 Collecting jupyter>=1.0.0 (from -r requirements.txt (line 20))
+#10 1.214   Downloading jupyter-1.1.1-py2.py3-none-any.whl.metadata (2.0 kB)
+#10 1.251 Collecting jupyterlab>=4.0.0 (from -r requirements.txt (line 21))
+#10 1.263   Downloading jupyterlab-4.5.0-py3-none-any.whl.metadata (16 kB)
+#10 1.287 Collecting notebook>=7.0.0 (from -r requirements.txt (line 22))
+#10 1.297   Downloading notebook-7.5.0-py3-none-any.whl.metadata (10 kB)
+#10 1.315 Collecting tqdm>=4.65.0 (from -r requirements.txt (line 25))
+#10 1.323   Downloading tqdm-4.67.1-py3-none-any.whl.metadata (57 kB)
+#10 1.376 Collecting scipy>=1.10.0 (from -r requirements.txt (line 26))
+#10 1.386   Downloading scipy-1.16.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (62 kB)
+#10 1.455 Collecting pillow>=10.0.0 (from -r requirements.txt (line 27))
+#10 1.489   Downloading pillow-12.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (8.8 kB)
+#10 1.504 Collecting python-dateutil>=2.8.2 (from pandas>=2.0.0->-r requirements.txt (line 3))
+#10 1.512   Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+#10 1.539 Collecting pytz>=2020.1 (from pandas>=2.0.0->-r requirements.txt (line 3))
+#10 1.547   Downloading pytz-2025.2-py2.py3-none-any.whl.metadata (22 kB)
+#10 1.561 Collecting tzdata>=2022.7 (from pandas>=2.0.0->-r requirements.txt (line 3))
+#10 1.568   Downloading tzdata-2025.2-py2.py3-none-any.whl.metadata (1.4 kB)
+#10 1.587 Collecting joblib>=1.2.0 (from scikit-learn>=1.3.0->-r requirements.txt (line 4))
+#10 1.596   Downloading joblib-1.5.2-py3-none-any.whl.metadata (5.6 kB)
+#10 1.609 Collecting threadpoolctl>=3.1.0 (from scikit-learn>=1.3.0->-r requirements.txt (line 4))
+#10 1.617   Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+#10 1.629 Collecting absl-py>=1.0.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.639   Downloading absl_py-2.3.1-py3-none-any.whl.metadata (3.3 kB)
+#10 1.651 Collecting astunparse>=1.6.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.662   Downloading astunparse-1.6.3-py2.py3-none-any.whl.metadata (4.4 kB)
+#10 1.679 Collecting flatbuffers>=24.3.25 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.688   Downloading flatbuffers-25.9.23-py2.py3-none-any.whl.metadata (875 bytes)
+#10 1.710 Collecting gast!=0.5.0,!=0.5.1,!=0.5.2,>=0.2.1 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.724   Downloading gast-0.6.0-py3-none-any.whl.metadata (1.3 kB)
+#10 1.745 Collecting google_pasta>=0.1.1 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.755   Downloading google_pasta-0.2.0-py3-none-any.whl.metadata (814 bytes)
+#10 1.780 Collecting libclang>=13.0.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.792   Downloading libclang-18.1.1-py2.py3-none-manylinux2014_aarch64.whl.metadata (5.2 kB)
+#10 1.815 Collecting opt_einsum>=2.3.2 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.830   Downloading opt_einsum-3.4.0-py3-none-any.whl.metadata (6.3 kB)
+#10 1.857 Collecting packaging (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.868   Downloading packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+#10 1.952 Collecting protobuf>=5.28.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.961   Downloading protobuf-6.33.1-cp39-abi3-manylinux2014_aarch64.whl.metadata (593 bytes)
+#10 1.980 Collecting requests<3,>=2.21.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 1.991   Downloading requests-2.32.5-py3-none-any.whl.metadata (4.9 kB)
+#10 2.066 Collecting setuptools (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.076   Downloading setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+#10 2.093 Collecting six>=1.12.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.102   Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+#10 2.116 Collecting termcolor>=1.1.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.147   Downloading termcolor-3.2.0-py3-none-any.whl.metadata (6.4 kB)
+#10 2.164 Collecting typing_extensions>=3.6.6 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.173   Downloading typing_extensions-4.15.0-py3-none-any.whl.metadata (3.3 kB)
+#10 2.237 Collecting wrapt>=1.11.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.247   Downloading wrapt-2.0.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (9.0 kB)
+#10 2.421 Collecting grpcio<2.0,>=1.24.3 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.430   Downloading grpcio-1.76.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (3.7 kB)
+#10 2.444 Collecting tensorboard~=2.20.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.453   Downloading tensorboard-2.20.0-py3-none-any.whl.metadata (1.8 kB)
+#10 2.470 Collecting keras>=3.10.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.479   Downloading keras-3.12.0-py3-none-any.whl.metadata (5.9 kB)
+#10 2.505 Collecting h5py>=3.11.0 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.515   Downloading h5py-3.15.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (3.0 kB)
+#10 2.532 Collecting ml_dtypes<1.0.0,>=0.5.1 (from tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.542   Downloading ml_dtypes-0.5.4-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl.metadata (8.9 kB)
+#10 2.594 Collecting charset_normalizer<4,>=2 (from requests<3,>=2.21.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.603   Downloading charset_normalizer-3.4.4-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (37 kB)
+#10 2.616 Collecting idna<4,>=2.5 (from requests<3,>=2.21.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.624   Downloading idna-3.11-py3-none-any.whl.metadata (8.4 kB)
+#10 2.642 Collecting urllib3<3,>=1.21.1 (from requests<3,>=2.21.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.650   Downloading urllib3-2.5.0-py3-none-any.whl.metadata (6.5 kB)
+#10 2.665 Collecting certifi>=2017.4.17 (from requests<3,>=2.21.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.673   Downloading certifi-2025.11.12-py3-none-any.whl.metadata (2.5 kB)
+#10 2.695 Collecting markdown>=2.6.8 (from tensorboard~=2.20.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.704   Downloading markdown-3.10-py3-none-any.whl.metadata (5.1 kB)
+#10 2.743 Collecting tensorboard-data-server<0.8.0,>=0.7.0 (from tensorboard~=2.20.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.773   Downloading tensorboard_data_server-0.7.2-py3-none-any.whl.metadata (1.1 kB)
+#10 2.806 Collecting werkzeug>=1.0.1 (from tensorboard~=2.20.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 2.815   Downloading werkzeug-3.1.3-py3-none-any.whl.metadata (3.7 kB)
+#10 2.849 Collecting contourpy>=1.0.1 (from matplotlib>=3.7.0->-r requirements.txt (line 15))
+#10 2.860   Downloading contourpy-1.3.3-cp313-cp313-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl.metadata (5.5 kB)
+#10 2.871 Collecting cycler>=0.10 (from matplotlib>=3.7.0->-r requirements.txt (line 15))
+#10 2.882   Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+#10 2.943 Collecting fonttools>=4.22.0 (from matplotlib>=3.7.0->-r requirements.txt (line 15))
+#10 2.952   Downloading fonttools-4.60.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (112 kB)
+#10 2.985 Collecting kiwisolver>=1.3.1 (from matplotlib>=3.7.0->-r requirements.txt (line 15))
+#10 2.999   Downloading kiwisolver-1.4.9-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl.metadata (6.3 kB)
+#10 3.020 Collecting pyparsing>=3 (from matplotlib>=3.7.0->-r requirements.txt (line 15))
+#10 3.032   Downloading pyparsing-3.2.5-py3-none-any.whl.metadata (5.0 kB)
+#10 3.064 Collecting narwhals>=1.15.1 (from plotly>=5.14.0->-r requirements.txt (line 17))
+#10 3.074   Downloading narwhals-2.12.0-py3-none-any.whl.metadata (11 kB)
+#10 3.087 Collecting jupyter-console (from jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 3.099   Downloading jupyter_console-6.6.3-py3-none-any.whl.metadata (5.8 kB)
+#10 3.114 Collecting nbconvert (from jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 3.123   Downloading nbconvert-7.16.6-py3-none-any.whl.metadata (8.5 kB)
+#10 3.144 Collecting ipykernel (from jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 3.153   Downloading ipykernel-7.1.0-py3-none-any.whl.metadata (4.5 kB)
+#10 3.171 Collecting ipywidgets (from jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 3.182   Downloading ipywidgets-8.1.8-py3-none-any.whl.metadata (2.4 kB)
+#10 3.194 Collecting async-lru>=1.0.0 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.205   Downloading async_lru-2.0.5-py3-none-any.whl.metadata (4.5 kB)
+#10 3.224 Collecting httpx<1,>=0.25.0 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.235   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#10 3.255 Collecting jinja2>=3.0.3 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.265   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 3.282 Collecting jupyter-core (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.299   Downloading jupyter_core-5.9.1-py3-none-any.whl.metadata (1.5 kB)
+#10 3.312 Collecting jupyter-lsp>=2.0.0 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.321   Downloading jupyter_lsp-2.3.0-py3-none-any.whl.metadata (1.8 kB)
+#10 3.343 Collecting jupyter-server<3,>=2.4.0 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.353   Downloading jupyter_server-2.17.0-py3-none-any.whl.metadata (8.5 kB)
+#10 3.372 Collecting jupyterlab-server<3,>=2.28.0 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.383   Downloading jupyterlab_server-2.28.0-py3-none-any.whl.metadata (5.9 kB)
+#10 3.398 Collecting notebook-shim>=0.2 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.407   Downloading notebook_shim-0.2.4-py3-none-any.whl.metadata (4.0 kB)
+#10 3.454 Collecting tornado>=6.2.0 (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.464   Downloading tornado-6.5.2-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (2.8 kB)
+#10 3.477 Collecting traitlets (from jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.486   Downloading traitlets-5.14.3-py3-none-any.whl.metadata (10 kB)
+#10 3.502 Collecting anyio (from httpx<1,>=0.25.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.512   Downloading anyio-4.11.0-py3-none-any.whl.metadata (4.1 kB)
+#10 3.525 Collecting httpcore==1.* (from httpx<1,>=0.25.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.533   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#10 3.566 Collecting h11>=0.16 (from httpcore==1.*->httpx<1,>=0.25.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.574   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 3.593 Collecting argon2-cffi>=21.1 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.604   Downloading argon2_cffi-25.1.0-py3-none-any.whl.metadata (4.1 kB)
+#10 3.622 Collecting jupyter-client>=7.4.4 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.630   Downloading jupyter_client-8.6.3-py3-none-any.whl.metadata (8.3 kB)
+#10 3.646 Collecting jupyter-events>=0.11.0 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.656   Downloading jupyter_events-0.12.0-py3-none-any.whl.metadata (5.8 kB)
+#10 3.667 Collecting jupyter-server-terminals>=0.4.4 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.678   Downloading jupyter_server_terminals-0.5.3-py3-none-any.whl.metadata (5.6 kB)
+#10 3.696 Collecting nbformat>=5.3.0 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.708   Downloading nbformat-5.10.4-py3-none-any.whl.metadata (3.6 kB)
+#10 3.728 Collecting prometheus-client>=0.9 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.739   Downloading prometheus_client-0.23.1-py3-none-any.whl.metadata (1.9 kB)
+#10 3.840 Collecting pyzmq>=24 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.852   Downloading pyzmq-27.1.0-cp312-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl.metadata (6.0 kB)
+#10 3.879 Collecting send2trash>=1.8.2 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.889   Downloading Send2Trash-1.8.3-py3-none-any.whl.metadata (4.0 kB)
+#10 3.902 Collecting terminado>=0.8.3 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.912   Downloading terminado-0.18.1-py3-none-any.whl.metadata (5.8 kB)
+#10 3.929 Collecting websocket-client>=1.7 (from jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.941   Downloading websocket_client-1.9.0-py3-none-any.whl.metadata (8.3 kB)
+#10 3.956 Collecting babel>=2.10 (from jupyterlab-server<3,>=2.28.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.966   Downloading babel-2.17.0-py3-none-any.whl.metadata (2.0 kB)
+#10 3.983 Collecting json5>=0.9.0 (from jupyterlab-server<3,>=2.28.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 3.993   Downloading json5-0.12.1-py3-none-any.whl.metadata (36 kB)
+#10 4.011 Collecting jsonschema>=4.18.0 (from jupyterlab-server<3,>=2.28.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.021   Downloading jsonschema-4.25.1-py3-none-any.whl.metadata (7.6 kB)
+#10 4.067 Collecting sniffio>=1.1 (from anyio->httpx<1,>=0.25.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.077   Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+#10 4.090 Collecting argon2-cffi-bindings (from argon2-cffi>=21.1->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.102   Downloading argon2_cffi_bindings-25.1.0-cp39-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl.metadata (7.4 kB)
+#10 4.119 Collecting wheel<1.0,>=0.23.0 (from astunparse>=1.6.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 4.129   Downloading wheel-0.45.1-py3-none-any.whl.metadata (2.3 kB)
+#10 4.153 Collecting comm>=0.1.1 (from ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.165   Downloading comm-0.2.3-py3-none-any.whl.metadata (3.7 kB)
+#10 4.260 Collecting debugpy>=1.6.5 (from ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.270   Downloading debugpy-1.8.17-py2.py3-none-any.whl.metadata (1.5 kB)
+#10 4.292 Collecting ipython>=7.23.1 (from ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.303   Downloading ipython-9.7.0-py3-none-any.whl.metadata (4.5 kB)
+#10 4.319 Collecting matplotlib-inline>=0.1 (from ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.331   Downloading matplotlib_inline-0.2.1-py3-none-any.whl.metadata (2.3 kB)
+#10 4.344 Collecting nest-asyncio>=1.4 (from ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.354   Downloading nest_asyncio-1.6.0-py3-none-any.whl.metadata (2.8 kB)
+#10 4.391 Collecting psutil>=5.7 (from ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.406   Downloading psutil-7.1.3-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (23 kB)
+#10 4.429 Collecting decorator>=4.3.2 (from ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.440   Downloading decorator-5.2.1-py3-none-any.whl.metadata (3.9 kB)
+#10 4.450 Collecting ipython-pygments-lexers>=1.0.0 (from ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.460   Downloading ipython_pygments_lexers-1.1.1-py3-none-any.whl.metadata (1.1 kB)
+#10 4.474 Collecting jedi>=0.18.1 (from ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.488   Downloading jedi-0.19.2-py2.py3-none-any.whl.metadata (22 kB)
+#10 4.509 Collecting pexpect>4.3 (from ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.520   Downloading pexpect-4.9.0-py2.py3-none-any.whl.metadata (2.5 kB)
+#10 4.541 Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.550   Downloading prompt_toolkit-3.0.52-py3-none-any.whl.metadata (6.4 kB)
+#10 4.571 Collecting pygments>=2.11.0 (from ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.585   Downloading pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+#10 4.596 Collecting stack_data>=0.6.0 (from ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.604   Downloading stack_data-0.6.3-py3-none-any.whl.metadata (18 kB)
+#10 4.620 Collecting wcwidth (from prompt_toolkit<3.1.0,>=3.0.41->ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.631   Downloading wcwidth-0.2.14-py2.py3-none-any.whl.metadata (15 kB)
+#10 4.651 Collecting parso<0.9.0,>=0.8.4 (from jedi>=0.18.1->ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 4.668   Downloading parso-0.8.5-py2.py3-none-any.whl.metadata (8.3 kB)
+#10 4.701 Collecting MarkupSafe>=2.0 (from jinja2>=3.0.3->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.712   Downloading markupsafe-3.0.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.7 kB)
+#10 4.729 Collecting attrs>=22.2.0 (from jsonschema>=4.18.0->jupyterlab-server<3,>=2.28.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.738   Downloading attrs-25.4.0-py3-none-any.whl.metadata (10 kB)
+#10 4.752 Collecting jsonschema-specifications>=2023.03.6 (from jsonschema>=4.18.0->jupyterlab-server<3,>=2.28.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.761   Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+#10 4.780 Collecting referencing>=0.28.4 (from jsonschema>=4.18.0->jupyterlab-server<3,>=2.28.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.788   Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+#10 4.890 Collecting rpds-py>=0.7.1 (from jsonschema>=4.18.0->jupyterlab-server<3,>=2.28.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.899   Downloading rpds_py-0.29.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl.metadata (4.1 kB)
+#10 4.919 Collecting platformdirs>=2.5 (from jupyter-core->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.928   Downloading platformdirs-4.5.0-py3-none-any.whl.metadata (12 kB)
+#10 4.943 Collecting python-json-logger>=2.0.4 (from jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.953   Downloading python_json_logger-4.0.0-py3-none-any.whl.metadata (4.0 kB)
+#10 4.973 Collecting pyyaml>=5.3 (from jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 4.983   Downloading pyyaml-6.0.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl.metadata (2.4 kB)
+#10 4.993 Collecting rfc3339-validator (from jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.002   Downloading rfc3339_validator-0.1.4-py2.py3-none-any.whl.metadata (1.5 kB)
+#10 5.012 Collecting rfc3986-validator>=0.1.1 (from jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.023   Downloading rfc3986_validator-0.1.1-py2.py3-none-any.whl.metadata (1.7 kB)
+#10 5.035 Collecting fqdn (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.043   Downloading fqdn-1.5.1-py3-none-any.whl.metadata (1.4 kB)
+#10 5.073 Collecting isoduration (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.085   Downloading isoduration-20.11.0-py3-none-any.whl.metadata (5.7 kB)
+#10 5.099 Collecting jsonpointer>1.13 (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.112   Downloading jsonpointer-3.0.0-py2.py3-none-any.whl.metadata (2.3 kB)
+#10 5.124 Collecting rfc3987-syntax>=1.1.0 (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.134   Downloading rfc3987_syntax-1.1.0-py3-none-any.whl.metadata (7.7 kB)
+#10 5.144 Collecting uri-template (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.158   Downloading uri_template-1.3.0-py3-none-any.whl.metadata (8.8 kB)
+#10 5.172 Collecting webcolors>=24.6.0 (from jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.180   Downloading webcolors-25.10.0-py3-none-any.whl.metadata (2.2 kB)
+#10 5.208 Collecting rich (from keras>=3.10.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 5.217   Downloading rich-14.2.0-py3-none-any.whl.metadata (18 kB)
+#10 5.228 Collecting namex (from keras>=3.10.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 5.241   Downloading namex-0.1.0-py3-none-any.whl.metadata (322 bytes)
+#10 5.277 Collecting optree (from keras>=3.10.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 5.289   Downloading optree-0.18.0-cp313-cp313-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl.metadata (34 kB)
+#10 5.311 Collecting beautifulsoup4 (from nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.319   Downloading beautifulsoup4-4.14.2-py3-none-any.whl.metadata (3.8 kB)
+#10 5.332 Collecting bleach!=5.0.0 (from bleach[css]!=5.0.0->nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.341   Downloading bleach-6.3.0-py3-none-any.whl.metadata (31 kB)
+#10 5.352 Collecting defusedxml (from nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.361   Downloading defusedxml-0.7.1-py2.py3-none-any.whl.metadata (32 kB)
+#10 5.375 Collecting jupyterlab-pygments (from nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.383   Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl.metadata (4.4 kB)
+#10 5.397 Collecting mistune<4,>=2.0.3 (from nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.408   Downloading mistune-3.1.4-py3-none-any.whl.metadata (1.8 kB)
+#10 5.421 Collecting nbclient>=0.5.0 (from nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.429   Downloading nbclient-0.10.2-py3-none-any.whl.metadata (8.3 kB)
+#10 5.442 Collecting pandocfilters>=1.4.1 (from nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.456   Downloading pandocfilters-1.5.1-py2.py3-none-any.whl.metadata (9.0 kB)
+#10 5.475 Collecting webencodings (from bleach!=5.0.0->bleach[css]!=5.0.0->nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.484   Downloading webencodings-0.5.1-py2.py3-none-any.whl.metadata (2.1 kB)
+#10 5.497 Collecting tinycss2<1.5,>=1.1.0 (from bleach[css]!=5.0.0->nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.507   Downloading tinycss2-1.4.0-py3-none-any.whl.metadata (3.0 kB)
+#10 5.528 Collecting fastjsonschema>=2.15 (from nbformat>=5.3.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.536   Downloading fastjsonschema-2.21.2-py3-none-any.whl.metadata (2.3 kB)
+#10 5.556 Collecting ptyprocess>=0.5 (from pexpect>4.3->ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.565   Downloading ptyprocess-0.7.0-py2.py3-none-any.whl.metadata (1.3 kB)
+#10 5.597 Collecting lark>=1.2.2 (from rfc3987-syntax>=1.1.0->jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.608   Downloading lark-1.3.1-py3-none-any.whl.metadata (1.8 kB)
+#10 5.630 Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.642   Downloading executing-2.2.1-py2.py3-none-any.whl.metadata (8.9 kB)
+#10 5.659 Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.671   Downloading asttokens-3.0.1-py3-none-any.whl.metadata (4.9 kB)
+#10 5.682 Collecting pure-eval (from stack_data>=0.6.0->ipython>=7.23.1->ipykernel->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.701   Downloading pure_eval-0.2.3-py3-none-any.whl.metadata (6.3 kB)
+#10 5.780 Collecting cffi>=1.0.1 (from argon2-cffi-bindings->argon2-cffi>=21.1->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.791   Downloading cffi-2.0.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl.metadata (2.6 kB)
+#10 5.804 Collecting pycparser (from cffi>=1.0.1->argon2-cffi-bindings->argon2-cffi>=21.1->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.812   Downloading pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+#10 5.828 Collecting soupsieve>1.2 (from beautifulsoup4->nbconvert->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.838   Downloading soupsieve-2.8-py3-none-any.whl.metadata (4.6 kB)
+#10 5.874 Collecting widgetsnbextension~=4.0.14 (from ipywidgets->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.886   Downloading widgetsnbextension-4.0.15-py3-none-any.whl.metadata (1.6 kB)
+#10 5.900 Collecting jupyterlab_widgets~=3.0.15 (from ipywidgets->jupyter>=1.0.0->-r requirements.txt (line 20))
+#10 5.910   Downloading jupyterlab_widgets-3.0.16-py3-none-any.whl.metadata (20 kB)
+#10 5.929 Collecting arrow>=0.15.0 (from isoduration->jsonschema[format-nongpl]>=4.18.0->jupyter-events>=0.11.0->jupyter-server<3,>=2.4.0->jupyterlab>=4.0.0->-r requirements.txt (line 21))
+#10 5.943   Downloading arrow-1.4.0-py3-none-any.whl.metadata (7.7 kB)
+#10 5.987 Collecting markdown-it-py>=2.2.0 (from rich->keras>=3.10.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 6.002   Downloading markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+#10 6.017 Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->keras>=3.10.0->tensorflow>=2.15.0->-r requirements.txt (line 8))
+#10 6.025   Downloading mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+#10 6.047 Downloading numpy-2.3.5-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (14.2 MB)
+#10 6.201    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.2/14.2 MB 92.1 MB/s  0:00:00
+#10 6.212 Downloading pandas-2.3.3-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (11.7 MB)
+#10 6.346    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11.7/11.7 MB 87.4 MB/s  0:00:00
+#10 6.355 Downloading scikit_learn-1.7.2-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (9.3 MB)
+#10 6.449    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.3/9.3 MB 101.9 MB/s  0:00:00
+#10 6.460 Downloading tensorflow-2.20.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (259.7 MB)
+#10 12.10    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 259.7/259.7 MB 46.1 MB/s  0:00:05
+#10 12.11 Downloading grpcio-1.76.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (6.4 MB)
+#10 12.20    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.4/6.4 MB 66.6 MB/s  0:00:00
+#10 12.21 Downloading ml_dtypes-0.5.4-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (5.0 MB)
+#10 12.29    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 64.4 MB/s  0:00:00
+#10 12.30 Downloading requests-2.32.5-py3-none-any.whl (64 kB)
+#10 12.31 Downloading charset_normalizer-3.4.4-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (147 kB)
+#10 12.33 Downloading idna-3.11-py3-none-any.whl (71 kB)
+#10 12.34 Downloading tensorboard-2.20.0-py3-none-any.whl (5.5 MB)
+#10 12.42    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 66.6 MB/s  0:00:00
+#10 12.43 Downloading tensorboard_data_server-0.7.2-py3-none-any.whl (2.4 kB)
+#10 12.44 Downloading typing_extensions-4.15.0-py3-none-any.whl (44 kB)
+#10 12.45 Downloading urllib3-2.5.0-py3-none-any.whl (129 kB)
+#10 12.46 Downloading matplotlib-3.10.7-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (9.5 MB)
+#10 12.61    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.5/9.5 MB 65.6 MB/s  0:00:00
+#10 12.62 Downloading seaborn-0.13.2-py3-none-any.whl (294 kB)
+#10 12.63 Downloading plotly-6.5.0-py3-none-any.whl (9.9 MB)
+#10 12.78    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 68.5 MB/s  0:00:00
+#10 12.79 Downloading jupyter-1.1.1-py2.py3-none-any.whl (2.7 kB)
+#10 12.80 Downloading jupyterlab-4.5.0-py3-none-any.whl (12.4 MB)
+#10 12.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12.4/12.4 MB 69.9 MB/s  0:00:00
+#10 12.99 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#10 13.00 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#10 13.01 Downloading jupyter_server-2.17.0-py3-none-any.whl (388 kB)
+#10 13.02 Downloading jupyterlab_server-2.28.0-py3-none-any.whl (59 kB)
+#10 13.06 Downloading notebook-7.5.0-py3-none-any.whl (14.5 MB)
+#10 13.34    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.5/14.5 MB 51.6 MB/s  0:00:00
+#10 13.36 Downloading notebook_shim-0.2.4-py3-none-any.whl (13 kB)
+#10 13.39 Downloading tqdm-4.67.1-py3-none-any.whl (78 kB)
+#10 13.40 Downloading scipy-1.16.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (33.3 MB)
+#10 13.92    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 33.3/33.3 MB 64.2 MB/s  0:00:00
+#10 13.93 Downloading pillow-12.0.0-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (6.3 MB)
+#10 14.02    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 68.6 MB/s  0:00:00
+#10 14.03 Downloading absl_py-2.3.1-py3-none-any.whl (135 kB)
+#10 14.04 Downloading anyio-4.11.0-py3-none-any.whl (109 kB)
+#10 14.06 Downloading argon2_cffi-25.1.0-py3-none-any.whl (14 kB)
+#10 14.07 Downloading astunparse-1.6.3-py2.py3-none-any.whl (12 kB)
+#10 14.09 Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+#10 14.10 Downloading wheel-0.45.1-py3-none-any.whl (72 kB)
+#10 14.12 Downloading async_lru-2.0.5-py3-none-any.whl (6.1 kB)
+#10 14.13 Downloading babel-2.17.0-py3-none-any.whl (10.2 MB)
+#10 14.28    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.2/10.2 MB 65.9 MB/s  0:00:00
+#10 14.29 Downloading certifi-2025.11.12-py3-none-any.whl (159 kB)
+#10 14.30 Downloading contourpy-1.3.3-cp313-cp313-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (334 kB)
+#10 14.31 Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+#10 14.33 Downloading flatbuffers-25.9.23-py2.py3-none-any.whl (30 kB)
+#10 14.34 Downloading fonttools-4.60.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (5.0 MB)
+#10 14.45    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.0/5.0 MB 44.0 MB/s  0:00:00
+#10 14.46 Downloading gast-0.6.0-py3-none-any.whl (21 kB)
+#10 14.47 Downloading google_pasta-0.2.0-py3-none-any.whl (57 kB)
+#10 14.48 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 14.50 Downloading h5py-3.15.1-cp313-cp313-manylinux_2_27_aarch64.manylinux_2_28_aarch64.whl (4.9 MB)
+#10 14.57    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 67.7 MB/s  0:00:00
+#10 14.60 Downloading ipykernel-7.1.0-py3-none-any.whl (117 kB)
+#10 14.61 Downloading comm-0.2.3-py3-none-any.whl (7.3 kB)
+#10 14.62 Downloading debugpy-1.8.17-py2.py3-none-any.whl (5.3 MB)
+#10 14.70    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 69.7 MB/s  0:00:00
+#10 14.71 Downloading ipython-9.7.0-py3-none-any.whl (618 kB)
+#10 14.72    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 618.9/618.9 kB 94.8 MB/s  0:00:00
+#10 14.73 Downloading prompt_toolkit-3.0.52-py3-none-any.whl (391 kB)
+#10 14.74 Downloading decorator-5.2.1-py3-none-any.whl (9.2 kB)
+#10 14.75 Downloading ipython_pygments_lexers-1.1.1-py3-none-any.whl (8.1 kB)
+#10 14.76 Downloading jedi-0.19.2-py2.py3-none-any.whl (1.6 MB)
+#10 14.78    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 68.0 MB/s  0:00:00
+#10 14.80 Downloading parso-0.8.5-py2.py3-none-any.whl (106 kB)
+#10 14.81 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 14.82 Downloading joblib-1.5.2-py3-none-any.whl (308 kB)
+#10 14.83 Downloading json5-0.12.1-py3-none-any.whl (36 kB)
+#10 14.84 Downloading jsonschema-4.25.1-py3-none-any.whl (90 kB)
+#10 14.85 Downloading attrs-25.4.0-py3-none-any.whl (67 kB)
+#10 14.87 Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+#10 14.88 Downloading jupyter_client-8.6.3-py3-none-any.whl (106 kB)
+#10 14.89 Downloading jupyter_core-5.9.1-py3-none-any.whl (29 kB)
+#10 14.90 Downloading jupyter_events-0.12.0-py3-none-any.whl (19 kB)
+#10 14.92 Downloading jsonpointer-3.0.0-py2.py3-none-any.whl (7.6 kB)
+#10 14.93 Downloading jupyter_lsp-2.3.0-py3-none-any.whl (76 kB)
+#10 14.94 Downloading jupyter_server_terminals-0.5.3-py3-none-any.whl (13 kB)
+#10 14.95 Downloading keras-3.12.0-py3-none-any.whl (1.5 MB)
+#10 14.97    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 83.6 MB/s  0:00:00
+#10 14.98 Downloading kiwisolver-1.4.9-cp313-cp313-manylinux_2_24_aarch64.manylinux_2_28_aarch64.whl (1.3 MB)
+#10 15.00    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 67.6 MB/s  0:00:00
+#10 15.01 Downloading libclang-18.1.1-py2.py3-none-manylinux2014_aarch64.whl (23.8 MB)
+#10 15.59    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23.8/23.8 MB 41.0 MB/s  0:00:00
+#10 15.60 Downloading markdown-3.10-py3-none-any.whl (107 kB)
+#10 15.62 Downloading markupsafe-3.0.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (24 kB)
+#10 15.64 Downloading matplotlib_inline-0.2.1-py3-none-any.whl (9.5 kB)
+#10 15.66 Downloading narwhals-2.12.0-py3-none-any.whl (425 kB)
+#10 15.68 Downloading nbconvert-7.16.6-py3-none-any.whl (258 kB)
+#10 15.70 Downloading mistune-3.1.4-py3-none-any.whl (53 kB)
+#10 15.73 Downloading bleach-6.3.0-py3-none-any.whl (164 kB)
+#10 15.81 Downloading tinycss2-1.4.0-py3-none-any.whl (26 kB)
+#10 15.83 Downloading nbclient-0.10.2-py3-none-any.whl (25 kB)
+#10 15.84 Downloading nbformat-5.10.4-py3-none-any.whl (78 kB)
+#10 15.85 Downloading fastjsonschema-2.21.2-py3-none-any.whl (24 kB)
+#10 15.86 Downloading nest_asyncio-1.6.0-py3-none-any.whl (5.2 kB)
+#10 15.87 Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+#10 15.88 Downloading packaging-25.0-py3-none-any.whl (66 kB)
+#10 15.89 Downloading pandocfilters-1.5.1-py2.py3-none-any.whl (8.7 kB)
+#10 15.89 Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+#10 15.90 Downloading platformdirs-4.5.0-py3-none-any.whl (18 kB)
+#10 15.91 Downloading prometheus_client-0.23.1-py3-none-any.whl (61 kB)
+#10 15.92 Downloading protobuf-6.33.1-cp39-abi3-manylinux2014_aarch64.whl (324 kB)
+#10 15.94 Downloading psutil-7.1.3-cp36-abi3-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (264 kB)
+#10 15.95 Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+#10 15.96 Downloading pygments-2.19.2-py3-none-any.whl (1.2 MB)
+#10 15.98    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 55.4 MB/s  0:00:00
+#10 15.98 Downloading pyparsing-3.2.5-py3-none-any.whl (113 kB)
+#10 15.99 Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+#10 16.01 Downloading python_json_logger-4.0.0-py3-none-any.whl (15 kB)
+#10 16.01 Downloading pytz-2025.2-py2.py3-none-any.whl (509 kB)
+#10 16.03 Downloading pyyaml-6.0.3-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (767 kB)
+#10 16.04    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 767.1/767.1 kB 61.2 MB/s  0:00:00
+#10 16.05 Downloading pyzmq-27.1.0-cp312-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (652 kB)
+#10 16.06    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 652.6/652.6 kB 66.5 MB/s  0:00:00
+#10 16.07 Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+#10 16.08 Downloading rfc3986_validator-0.1.1-py2.py3-none-any.whl (4.2 kB)
+#10 16.09 Downloading rfc3987_syntax-1.1.0-py3-none-any.whl (8.0 kB)
+#10 16.10 Downloading lark-1.3.1-py3-none-any.whl (113 kB)
+#10 16.11 Downloading rpds_py-0.29.0-cp313-cp313-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (391 kB)
+#10 16.12 Downloading Send2Trash-1.8.3-py3-none-any.whl (18 kB)
+#10 16.13 Downloading setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+#10 16.14    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 61.0 MB/s  0:00:00
+#10 16.16 Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+#10 16.18 Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+#10 16.19 Downloading asttokens-3.0.1-py3-none-any.whl (27 kB)
+#10 16.22 Downloading executing-2.2.1-py2.py3-none-any.whl (28 kB)
+#10 16.23 Downloading termcolor-3.2.0-py3-none-any.whl (7.7 kB)
+#10 16.25 Downloading terminado-0.18.1-py3-none-any.whl (14 kB)
+#10 16.27 Downloading threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+#10 16.29 Downloading tornado-6.5.2-cp39-abi3-manylinux_2_17_aarch64.manylinux2014_aarch64.whl (444 kB)
+#10 16.30 Downloading traitlets-5.14.3-py3-none-any.whl (85 kB)
+#10 16.32 Downloading tzdata-2025.2-py2.py3-none-any.whl (347 kB)
+#10 16.33 Downloading webcolors-25.10.0-py3-none-any.whl (14 kB)
+#10 16.35 Downloading webencodings-0.5.1-py2.py3-none-any.whl (11 kB)
+#10 16.37 Downloading websocket_client-1.9.0-py3-none-any.whl (82 kB)
+#10 16.39 Downloading werkzeug-3.1.3-py3-none-any.whl (224 kB)
+#10 16.41 Downloading wrapt-2.0.1-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.manylinux_2_28_aarch64.whl (123 kB)
+#10 16.43 Downloading argon2_cffi_bindings-25.1.0-cp39-abi3-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (81 kB)
+#10 16.44 Downloading cffi-2.0.0-cp313-cp313-manylinux2014_aarch64.manylinux_2_17_aarch64.whl (220 kB)
+#10 16.47 Downloading beautifulsoup4-4.14.2-py3-none-any.whl (106 kB)
+#10 16.48 Downloading soupsieve-2.8-py3-none-any.whl (36 kB)
+#10 16.50 Downloading defusedxml-0.7.1-py2.py3-none-any.whl (25 kB)
+#10 16.51 Downloading fqdn-1.5.1-py3-none-any.whl (9.1 kB)
+#10 16.53 Downloading ipywidgets-8.1.8-py3-none-any.whl (139 kB)
+#10 16.54 Downloading jupyterlab_widgets-3.0.16-py3-none-any.whl (914 kB)
+#10 16.55    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 914.9/914.9 kB 69.4 MB/s  0:00:00
+#10 16.57 Downloading widgetsnbextension-4.0.15-py3-none-any.whl (2.2 MB)
+#10 16.62    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 54.1 MB/s  0:00:00
+#10 16.63 Downloading isoduration-20.11.0-py3-none-any.whl (11 kB)
+#10 16.64 Downloading arrow-1.4.0-py3-none-any.whl (68 kB)
+#10 16.66 Downloading jupyter_console-6.6.3-py3-none-any.whl (24 kB)
+#10 16.67 Downloading jupyterlab_pygments-0.3.0-py3-none-any.whl (15 kB)
+#10 16.70 Downloading namex-0.1.0-py3-none-any.whl (5.9 kB)
+#10 16.71 Downloading optree-0.18.0-cp313-cp313-manylinux_2_26_aarch64.manylinux_2_28_aarch64.whl (368 kB)
+#10 16.73 Downloading pure_eval-0.2.3-py3-none-any.whl (11 kB)
+#10 16.74 Downloading pycparser-2.23-py3-none-any.whl (118 kB)
+#10 16.75 Downloading rfc3339_validator-0.1.4-py2.py3-none-any.whl (3.5 kB)
+#10 16.76 Downloading rich-14.2.0-py3-none-any.whl (243 kB)
+#10 16.77 Downloading markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+#10 16.78 Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+#10 16.80 Downloading uri_template-1.3.0-py3-none-any.whl (11 kB)
+#10 16.81 Downloading wcwidth-0.2.14-py2.py3-none-any.whl (37 kB)
+#10 17.24 Installing collected packages: webencodings, pytz, pure-eval, ptyprocess, namex, libclang, flatbuffers, fastjsonschema, wrapt, widgetsnbextension, wheel, websocket-client, webcolors, wcwidth, urllib3, uri-template, tzdata, typing_extensions, traitlets, tqdm, tornado, tinycss2, threadpoolctl, termcolor, tensorboard-data-server, soupsieve, sniffio, six, setuptools, send2trash, rpds-py, rfc3986-validator, pyzmq, pyyaml, python-json-logger, pyparsing, pygments, pycparser, psutil, protobuf, prometheus-client, platformdirs, pillow, pexpect, parso, pandocfilters, packaging, opt_einsum, numpy, nest-asyncio, narwhals, mistune, mdurl, MarkupSafe, markdown, lark, kiwisolver, jupyterlab_widgets, jupyterlab-pygments, jsonpointer, json5, joblib, idna, h11, gast, fqdn, fonttools, executing, defusedxml, decorator, debugpy, cycler, comm, charset_normalizer, certifi, bleach, babel, attrs, async-lru, asttokens, absl-py, werkzeug, terminado, stack_data, scipy, rfc3987-syntax, rfc3339-validator, requests, referencing, python-dateutil, prompt_toolkit, plotly, optree, ml_dtypes, matplotlib-inline, markdown-it-py, jupyter-core, jinja2, jedi, ipython-pygments-lexers, httpcore, h5py, grpcio, google_pasta, contourpy, cffi, beautifulsoup4, astunparse, anyio, tensorboard, scikit-learn, rich, pandas, matplotlib, jupyter-server-terminals, jupyter-client, jsonschema-specifications, ipython, httpx, arrow, argon2-cffi-bindings, seaborn, keras, jsonschema, isoduration, ipywidgets, ipykernel, argon2-cffi, tensorflow, nbformat, jupyter-console, nbclient, jupyter-events, nbconvert, jupyter-server, notebook-shim, jupyterlab-server, jupyter-lsp, jupyterlab, notebook, jupyter
+#10 34.81 
+#10 34.82 Successfully installed MarkupSafe-3.0.3 absl-py-2.3.1 anyio-4.11.0 argon2-cffi-25.1.0 argon2-cffi-bindings-25.1.0 arrow-1.4.0 asttokens-3.0.1 astunparse-1.6.3 async-lru-2.0.5 attrs-25.4.0 babel-2.17.0 beautifulsoup4-4.14.2 bleach-6.3.0 certifi-2025.11.12 cffi-2.0.0 charset_normalizer-3.4.4 comm-0.2.3 contourpy-1.3.3 cycler-0.12.1 debugpy-1.8.17 decorator-5.2.1 defusedxml-0.7.1 executing-2.2.1 fastjsonschema-2.21.2 flatbuffers-25.9.23 fonttools-4.60.1 fqdn-1.5.1 gast-0.6.0 google_pasta-0.2.0 grpcio-1.76.0 h11-0.16.0 h5py-3.15.1 httpcore-1.0.9 httpx-0.28.1 idna-3.11 ipykernel-7.1.0 ipython-9.7.0 ipython-pygments-lexers-1.1.1 ipywidgets-8.1.8 isoduration-20.11.0 jedi-0.19.2 jinja2-3.1.6 joblib-1.5.2 json5-0.12.1 jsonpointer-3.0.0 jsonschema-4.25.1 jsonschema-specifications-2025.9.1 jupyter-1.1.1 jupyter-client-8.6.3 jupyter-console-6.6.3 jupyter-core-5.9.1 jupyter-events-0.12.0 jupyter-lsp-2.3.0 jupyter-server-2.17.0 jupyter-server-terminals-0.5.3 jupyterlab-4.5.0 jupyterlab-pygments-0.3.0 jupyterlab-server-2.28.0 jupyterlab_widgets-3.0.16 keras-3.12.0 kiwisolver-1.4.9 lark-1.3.1 libclang-18.1.1 markdown-3.10 markdown-it-py-4.0.0 matplotlib-3.10.7 matplotlib-inline-0.2.1 mdurl-0.1.2 mistune-3.1.4 ml_dtypes-0.5.4 namex-0.1.0 narwhals-2.12.0 nbclient-0.10.2 nbconvert-7.16.6 nbformat-5.10.4 nest-asyncio-1.6.0 notebook-7.5.0 notebook-shim-0.2.4 numpy-2.3.5 opt_einsum-3.4.0 optree-0.18.0 packaging-25.0 pandas-2.3.3 pandocfilters-1.5.1 parso-0.8.5 pexpect-4.9.0 pillow-12.0.0 platformdirs-4.5.0 plotly-6.5.0 prometheus-client-0.23.1 prompt_toolkit-3.0.52 protobuf-6.33.1 psutil-7.1.3 ptyprocess-0.7.0 pure-eval-0.2.3 pycparser-2.23 pygments-2.19.2 pyparsing-3.2.5 python-dateutil-2.9.0.post0 python-json-logger-4.0.0 pytz-2025.2 pyyaml-6.0.3 pyzmq-27.1.0 referencing-0.37.0 requests-2.32.5 rfc3339-validator-0.1.4 rfc3986-validator-0.1.1 rfc3987-syntax-1.1.0 rich-14.2.0 rpds-py-0.29.0 scikit-learn-1.7.2 scipy-1.16.3 seaborn-0.13.2 send2trash-1.8.3 setuptools-80.9.0 six-1.17.0 sniffio-1.3.1 soupsieve-2.8 stack_data-0.6.3 tensorboard-2.20.0 tensorboard-data-server-0.7.2 tensorflow-2.20.0 termcolor-3.2.0 terminado-0.18.1 threadpoolctl-3.6.0 tinycss2-1.4.0 tornado-6.5.2 tqdm-4.67.1 traitlets-5.14.3 typing_extensions-4.15.0 tzdata-2025.2 uri-template-1.3.0 urllib3-2.5.0 wcwidth-0.2.14 webcolors-25.10.0 webencodings-0.5.1 websocket-client-1.9.0 werkzeug-3.1.3 wheel-0.45.1 widgetsnbextension-4.0.15 wrapt-2.0.1
+#10 34.82 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 34.88 
+#10 34.88 [notice] A new release of pip is available: 25.2 -> 25.3
+#10 34.88 [notice] To update, run: pip install --upgrade pip
+#10 DONE 35.6s
+
+#11 [6/6] COPY . .
+#11 DONE 0.0s
+
+#12 exporting to image
+#12 exporting layers
+#12 exporting layers 3.3s done
+#12 writing image sha256:774998c3da7919b3dfc785afd81e2866ef662e7ec4fae6b482bd2923e2ea1a69
+#12 writing image sha256:774998c3da7919b3dfc785afd81e2866ef662e7ec4fae6b482bd2923e2ea1a69 done
+#12 naming to docker.io/library/ml-python done
+#12 DONE 3.3s
